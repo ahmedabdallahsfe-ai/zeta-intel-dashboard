@@ -60,6 +60,11 @@ SUBSET_OF = {'DULOXEPRIN 60': 'Duloxetine 60'}
 # actual form rows delivered for a FORM_SPLIT brand -> exact brick-level split replaces the national form-mix estimate
 # (checked 2026-10-30: territory Evastine = IQVIA_SOURCE tablets + oral solution; EVASTINE Syrup = national oral solution, every month)
 FORM_ACTUAL = {'Evastine': ('EVASTINE Syrup', 'Evastine oral solution')}
+# Oct-2026 month added to the Oct-30 delivery (Ahmed 2026-11-30: "run on October"): IQVIA did not deliver the aggregate rows
+# Duloxetine 60 and Evastine for Oct-26 -> orphan child/form rows are kept as standalone (warned, not failed).
+# New Oct-26 markets with no Zeta defined market yet -> excluded from the territory facts (warned) until mapped.
+EXCLUDE_NEW = {'Finoxlab': 'C03A1 POT SPARING AGENTS PLAIN', 'IMEGLISPIRE': 'A10X9 OTH DRG USED IN DIABETES',
+               'IMEGLIMIN MOLECULES': 'A10X9 OTH DRG USED IN DIABETES'}
 # competitor set changed vs the previous delivery (whole 24-month window restated, trends inside the delivery are consistent)
 DELIVERY_NOTES = {'A10P1 SGLT2 INHIB A-DIAB PLAIN': 'DIACURIMAP now inside Others A10P1',
                   'A10P3 SGLT2 INH & BIGUAN COMBS': 'DIAFLOZIMET, DIGLIFLOZ PLUS, MELLITOFIX MET inside Others; DAPABLIX MET, DEXIGLOFOZIN PLUS named',
@@ -263,6 +268,7 @@ def main():
     t0 = datetime.datetime.now()
     import gc
     # big side sources first (cached), before the territory workbook is in memory
+    WARN = []
     IQS = iq_sector() if (FORM_SPLIT or ANCHOR_NEW) else {}; gc.collect()
     IW = inhouse_weights() if (ANCHOR_NEW or STORE_SPLIT) else {}; gc.collect()
     TG = sales_targets(); gc.collect()
@@ -282,6 +288,11 @@ def main():
     d['M'] = pd.to_datetime(d['Month'])
     K6 = ['Region', 'Territory', BR, 'Sector', 'Brand Name', 'M']
     d = d.groupby(K6, as_index=False)[[R, U]].sum()  # source level (workbook rows are split by position)
+    for b_, mk_ in EXCLUDE_NEW.items():
+        xb = d['Brand Name'] == b_
+        if xb.any():
+            WARN.append(f'{b_} ({mk_}, {d.loc[xb, R].sum()/1e6:,.1f}M) not in Brand_Map - new market without a Zeta defined market, excluded')
+            print(f'[iqvia_geo] excluded unmapped new brand {b_} ({d.loc[xb, R].sum()/1e6:,.1f}M)'); d = d[~xb]
     raw_total = float(d[R].sum()); netted = 0.0; SUB_META = {}
     # ---- subset rows: a brand already contained in an aggregate row -> net it out of the aggregate (never added twice) ----
     KB = [BR, 'Sector', 'M']
@@ -293,7 +304,11 @@ def main():
         cv = c.groupby(KB)[[R, U]].sum()
         j = d.loc[pm, KB].merge(cv.reset_index(), on=KB, how='left').fillna(0.0)
         orphan = cv.drop(index=pd.MultiIndex.from_frame(d.loc[pm, KB]), errors='ignore')
-        if float(orphan[R].sum()) > 1000: fail(f'subset rule: {ch} has {orphan[R].sum():,.0f} EGP in brick-months without {par}')
+        if float(orphan[R].sum()) > 1000:
+            om = sorted({m_.strftime('%b-%y') for m_ in orphan.index.get_level_values('M')})
+            WARN.append(f'{ch}: {orphan[R].sum()/1e6:,.2f}M in brick-months without {par} ({", ".join(om)}) - kept as standalone, {par} not delivered')
+            print(f'[iqvia_geo] subset rule: {ch} orphan {orphan[R].sum():,.0f} EGP ({", ".join(om)}) kept standalone (no {par} row)')
+            cv = cv.drop(index=orphan.index)
         nv = d.loc[pm, R].values - j[R].values; nu = d.loc[pm, U].values - j[U].values
         if nv.min() < -1: fail(f'subset rule: {ch} exceeds {par} in some brick-months (min {nv.min():,.0f}) - not a subset')
         d.loc[pm, R] = np.maximum(nv, 0.0); d.loc[pm, U] = np.maximum(nu, 0.0)
@@ -309,7 +324,14 @@ def main():
             # exact split from the delivered form row: <fa part> = that row, the other part = total - that row
             c = d[d['Brand Name'] == fa[0]].groupby(KB)[[R, U]].sum()
             j = x[KB].merge(c.reset_index(), on=KB, how='left').fillna(0.0)
-            orphan = float(c[R].sum()) - float(j[R].sum())
+            oc = c.drop(index=pd.MultiIndex.from_frame(x[KB]), errors='ignore')
+            orph_pc = None
+            if float(oc[R].sum()) > 1000:
+                om = sorted({m_.strftime('%b-%y') for m_ in oc.index.get_level_values('M')})
+                WARN.append(f'{fb}: {fa[0]} {oc[R].sum()/1e6:,.2f}M in brick-months without {fb} ({", ".join(om)}) - kept as {fa[1]}; other forms missing')
+                print(f'[iqvia_geo] form split {fb}: orphan {fa[0]} {oc[R].sum():,.0f} EGP ({", ".join(om)}) -> {fa[1]}')
+                orph_pc = d[d['Brand Name'] == fa[0]].merge(oc.reset_index()[KB], on=KB, how='inner'); orph_pc['Brand Name'] = fa[1]
+            orphan = float(c[R].sum()) - float(j[R].sum()) - float(oc[R].sum())
             if abs(orphan) > 1000: fail(f'form split {fb}: {fa[0]} has {orphan:,.0f} EGP in brick-months without {fb}')
             if (x[R].values - j[R].values).min() < -1: fail(f'form split {fb}: {fa[0]} exceeds {fb} - not a subset')
             pieces = []
@@ -319,8 +341,8 @@ def main():
                 else: y[R] = np.maximum(x[R].values - j[R].values, 0.0); y[U] = np.maximum(x[U].values - j[U].values, 0.0)
                 y['Brand Name'] = nm; pieces.append(y)
                 FS_META[nm] = {'from': fb, 'basis': 'IQVIA territory actual (' + fa[0] + ')', 'share': round(float(y[R].sum() / x[R].sum()), 4) if x[R].sum() else None}
-            before = float(x[R].sum()); d = pd.concat([d[~d['Brand Name'].isin([fb, fa[0]])]] + pieces, ignore_index=True)
-            after = sum(float(p_[R].sum()) for p_ in pieces); netted += float(c[R].sum())
+            before = float(x[R].sum()); d = pd.concat([d[~d['Brand Name'].isin([fb, fa[0]])]] + pieces + ([orph_pc] if orph_pc is not None else []), ignore_index=True)
+            after = sum(float(p_[R].sum()) for p_ in pieces); netted += float(c[R].sum()) - float(oc[R].sum())
             if abs(before - after) > max(1000, before * 1e-6): fail(f'form split of {fb} does not add up ({after:,.0f} vs {before:,.0f})')
             print(f'[iqvia_geo] form split {fb} from ACTUAL {fa[0]}: ' + ', '.join(f'{k} {v["share"]:.1%}' for k, v in FS_META.items() if v['from'] == fb))
             continue
@@ -467,7 +489,6 @@ def main():
     an = pd.concat(parts, ignore_index=True)
     # rescale each brand-month to the latest IQVIA_SOURCE national value (the workbook was built on an earlier delivery)
     IQN = iqvia_national(); ANC_META = {}
-    WARN = []
     iq_last = max((ym for v in (IQN or {}).values() for ym in v), default=None)
     if iq_last and iq_last < last.strftime('%Y-%m'):
         WARN.append(f'Territory delivery ends {last.strftime("%b-%y")} but IQVIA_SOURCE ends {pd.Timestamp(iq_last + "-01").strftime("%b-%y")}: '

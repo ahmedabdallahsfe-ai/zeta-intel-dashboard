@@ -1,50 +1,50 @@
 window.ZETA_REGULATORY_PIPELINE = {
   "meta": {
-    "generatedAt": "2026-11-23T10:48:59.974961+00:00",
+    "generatedAt": "2026-11-30T18:46:35.306411+00:00",
     "eventYear": 2026,
-    "totalRecords": 93,
+    "totalRecords": 96,
     "sourcesTotal": 2,
     "sourcesHealthy": 2,
     "sourceHealth": [
       {
-        "timestamp": "2026-11-23T10:49:00.067141+00:00",
+        "timestamp": "2026-11-30T18:46:35.383293+00:00",
         "id": "fda_novel_approvals",
         "name": "FDA Novel Drug Approvals",
         "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
         "status": "PASS",
         "http_status": 200,
-        "elapsed_s": 2.3,
-        "records_returned": 55,
+        "elapsed_s": 0.45,
+        "records_returned": 57,
         "error_type": null,
         "error_message": null
       },
       {
-        "timestamp": "2026-11-23T10:49:02.370519+00:00",
+        "timestamp": "2026-11-30T18:46:35.836652+00:00",
         "id": "ema_medicines",
         "name": "EMA Medicines Dataset",
         "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
         "status": "PASS",
         "http_status": 200,
-        "elapsed_s": 61.37,
-        "records_returned": 38,
+        "elapsed_s": 30.02,
+        "records_returned": 39,
         "error_type": null,
         "error_message": "17 Zeta-relevant record(s) had no dated evidence field and were skipped (not an error, informational)."
       }
     ],
     "counts": {
-      "total2026Records": 93,
-      "globalApproved2026": 78,
+      "total2026Records": 96,
+      "globalApproved2026": 81,
       "globalUnderReview2026": 1,
       "globalNearApproval2026": 12,
       "egyptRegistered2026": 5,
       "egyptUnderRegistration2026": 7,
       "egyptWatchlistCount": 30,
-      "executiveSignalsCount": 90
+      "executiveSignalsCount": 93
     },
     "droppedPre2026": 0,
     "architecture": "4-Tier 2026 Pharmaceutical Regulatory & Egypt Registration Intelligence",
     "tiers": {
-      "tier1_global_regulatory_2026": 93,
+      "tier1_global_regulatory_2026": 96,
       "tier2_egypt_registered_2026": 5,
       "tier3_egypt_under_registration_2026": 7,
       "tier4_egypt_watchlist_2026": 30
@@ -53,7 +53,7 @@ window.ZETA_REGULATORY_PIPELINE = {
   },
   "records": [
     {
-      "id": "reg_2026_20261211_10858",
+      "id": "reg_2026_20261211_23683",
       "event_year": 2026,
       "drug_name": "Inijaq",
       "active_ingredient": "tofacitinib",
@@ -84,12 +84,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261211_33244",
+      "id": "reg_2026_20261211_74659",
       "event_year": 2026,
       "drug_name": "Povofortay",
       "active_ingredient": "povorcitinib",
@@ -120,12 +120,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261211_85822",
+      "id": "reg_2026_20261211_21327",
       "event_year": 2026,
       "drug_name": "Donrafylix",
       "active_ingredient": "insulin aspart",
@@ -164,12 +164,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261211_63541",
+      "id": "reg_2026_20261211_39286",
       "event_year": 2026,
       "drug_name": "Garzulys",
       "active_ingredient": "insulin aspart",
@@ -208,12 +208,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261211_76083",
+      "id": "reg_2026_20261211_88593",
       "event_year": 2026,
       "drug_name": "Ruxolitinib Krka",
       "active_ingredient": "ruxolitinib",
@@ -250,12 +250,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261202_56707",
+      "id": "reg_2026_20261202_49347",
       "event_year": 2026,
       "drug_name": "mNexspike",
       "active_ingredient": "COVID-19 mRNA vaccine",
@@ -286,12 +286,84 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261118_77498",
+      "id": "reg_2026_20261124_43203",
+      "event_year": 2026,
+      "drug_name": "Ekitna",
+      "active_ingredient": "bezuclastinib",
+      "applicant": "Innovator Biopharma",
+      "indication_text": "To treat advanced gastrointestinal stromal tumors, in combination with sunitinib, in adults who have received prior treatment with imatinib",
+      "summary_line1": "Novel 2026 therapeutic molecule (bezuclastinib) indicated for advanced gastrointestinal stromal tumors, in combination with sunitinib, in adults who have received prior treatment with imatinib.",
+      "summary_line2": "Strategic targeted oncology milestone tracking precision therapy paradigms in Egyptian cancer centers.",
+      "therapeutic_area": "Oncology & Hematology",
+      "secondary_therapeutic_areas": [],
+      "molecules": [],
+      "companies": [],
+      "brands": [],
+      "mechanisms": [],
+      "business_units": [
+        "Corporate"
+      ],
+      "is_competitor": false,
+      "global_stage": "APPROVED",
+      "global_stage_date": "2026-11-24",
+      "global_source": "FDA Official Novel Drug Approval (2026)",
+      "global_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "evidence_level": 1,
+      "egypt_status": "STATUS_UNKNOWN",
+      "egypt_applicant": null,
+      "egypt_registration_number": null,
+      "egypt_evidence_url": null,
+      "egypt_last_verified": null,
+      "readiness_score": null,
+      "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
+      "readiness_components": [],
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
+      "confidence": "HIGH",
+      "executive_signal": true
+    },
+    {
+      "id": "reg_2026_20261123_89620",
+      "event_year": 2026,
+      "drug_name": "Welgemda",
+      "active_ingredient": "ribitol",
+      "applicant": "Innovator Biopharma",
+      "indication_text": "To treat limb-girdle muscular dystrophy type 2I/R9",
+      "summary_line1": "Novel 2026 therapeutic molecule (ribitol) indicated for limb-girdle muscular dystrophy type 2I/R9.",
+      "summary_line2": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
+      "therapeutic_area": "Specialty Care & Novel Biologics",
+      "secondary_therapeutic_areas": [],
+      "molecules": [],
+      "companies": [],
+      "brands": [],
+      "mechanisms": [],
+      "business_units": [
+        "Corporate"
+      ],
+      "is_competitor": false,
+      "global_stage": "APPROVED",
+      "global_stage_date": "2026-11-23",
+      "global_source": "FDA Official Novel Drug Approval (2026)",
+      "global_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "evidence_level": 1,
+      "egypt_status": "STATUS_UNKNOWN",
+      "egypt_applicant": null,
+      "egypt_registration_number": null,
+      "egypt_evidence_url": null,
+      "egypt_last_verified": null,
+      "readiness_score": null,
+      "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
+      "readiness_components": [],
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
+      "confidence": "HIGH",
+      "executive_signal": true
+    },
+    {
+      "id": "reg_2026_20261118_62221",
       "event_year": 2026,
       "drug_name": "Livsayis",
       "active_ingredient": "cemdisiran",
@@ -322,12 +394,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261118_90521",
+      "id": "reg_2026_20261118_05483",
       "event_year": 2026,
       "drug_name": "Infilbray",
       "active_ingredient": "venglustat",
@@ -358,12 +430,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261117_28848",
+      "id": "reg_2026_20261117_26619",
       "event_year": 2026,
       "drug_name": "Lembaz",
       "active_ingredient": "adrabetadex",
@@ -394,12 +466,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261117_58868",
+      "id": "reg_2026_20261117_01579",
       "event_year": 2026,
       "drug_name": "Nelkarmi",
       "active_ingredient": "neladalkib",
@@ -430,12 +502,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261116_43551",
+      "id": "reg_2026_20261116_30622",
       "event_year": 2026,
       "drug_name": "Wilserdly",
       "active_ingredient": "giredestrant",
@@ -466,12 +538,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261113_22535",
+      "id": "reg_2026_20261113_74281",
       "event_year": 2026,
       "drug_name": "Klygefa",
       "active_ingredient": "gefurulimab-gaks",
@@ -502,12 +574,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261113_15403",
+      "id": "reg_2026_20261113_13535",
       "event_year": 2026,
       "drug_name": "Pimjetmi",
       "active_ingredient": "pimicotinib",
@@ -538,12 +610,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261109_78946",
+      "id": "reg_2026_20261109_46384",
       "event_year": 2026,
       "drug_name": "Sunharbo",
       "active_ingredient": "asundexian",
@@ -574,12 +646,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261020_17126",
+      "id": "reg_2026_20261020_09713",
       "event_year": 2026,
       "drug_name": "Hibsago",
       "active_ingredient": "bepirovirsen&nbsp;",
@@ -610,12 +682,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261015_18156",
+      "id": "reg_2026_20261015_96336",
       "event_year": 2026,
       "drug_name": "Neuzafy",
       "active_ingredient": "filgrastim",
@@ -652,12 +724,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261015_99809",
+      "id": "reg_2026_20261015_75445",
       "event_year": 2026,
       "drug_name": "Foundayo",
       "active_ingredient": "Orforglipron",
@@ -703,12 +775,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "EDA under-registration evidence: https://clinicaltrials.gov/study/NCT05869903"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261015_91714",
+      "id": "reg_2026_20261015_28685",
       "event_year": 2026,
       "drug_name": "Kizfizo",
       "active_ingredient": "temozolomide",
@@ -745,12 +817,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261015_27397",
+      "id": "reg_2026_20261015_52244",
       "event_year": 2026,
       "drug_name": "Yuviwel",
       "active_ingredient": "Navepegritide",
@@ -787,12 +859,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261009_87715",
+      "id": "reg_2026_20261009_91736",
       "event_year": 2026,
       "drug_name": "Hovilpri",
       "active_ingredient": "pritelivir",
@@ -823,12 +895,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261002_38872",
+      "id": "reg_2026_20261002_98443",
       "event_year": 2026,
       "drug_name": "Gotenfia",
       "active_ingredient": "golimumab",
@@ -861,12 +933,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260928_51467",
+      "id": "reg_2026_20260928_31858",
       "event_year": 2026,
       "drug_name": "Emcitate",
       "active_ingredient": "tiratricol",
@@ -897,12 +969,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260925_57176",
+      "id": "reg_2026_20260925_55983",
       "event_year": 2026,
       "drug_name": "Atebrioz&nbsp;",
       "active_ingredient": "zilurgisertib",
@@ -933,12 +1005,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260925_93450",
+      "id": "reg_2026_20260925_17615",
       "event_year": 2026,
       "drug_name": "Juvmo",
       "active_ingredient": "tavapadon",
@@ -969,12 +1041,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260923_69879",
+      "id": "reg_2026_20260923_69914",
       "event_year": 2026,
       "drug_name": "Lyrfigtu",
       "active_ingredient": "lirafugratinib",
@@ -1005,12 +1077,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260923_45082",
+      "id": "reg_2026_20260923_88225",
       "event_year": 2026,
       "drug_name": "Onswik",
       "active_ingredient": "insulin efsitora alfa-gobe",
@@ -1043,12 +1115,50 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260918_51640",
+      "id": "reg_2026_20260918_38476",
+      "event_year": 2026,
+      "drug_name": "Lyrokaul",
+      "active_ingredient": "lerodalcibep",
+      "applicant": "LIB Therapeutics B.V.",
+      "indication_text": "Lyrokaul is indicated in adults with primary hypercholesterolaemia (heterozygous familial (HeFH) and non-familial) or mixed dyslipidaemia as an adjunct to diet:  in combination with a statin or statin with other lipid-lowering therapies in patients unable to reach low-density lipoprotein cholesterol (LDL-C) goals with the maximum tolerated dose of a statin, or alone or in combination with other lipid-lowering therapies in patients who are statin intolerant or for whom a statin is contraindicated.",
+      "summary_line1": "Novel 2026 therapeutic molecule (lerodalcibep) indicated for Lyrokaul is indicated in adults with primary hypercholesterolaemia (heterozygous familial (HeFH) and non-familial) or mixed dyslipidaemia as an adjunct to diet:  in combination with a statin or statin with other lipid-lowering therapies in patients unable to reach low-density lipoprotein cholesterol (LDL-C) goals with the maximum tolerated dose of a statin, or alone or in combination with other lipid-lowering therapies in patients who are statin intolerant or for whom a statin is contraindicated..",
+      "summary_line2": "2026 global regulatory milestone by LIB Therapeutics B.V. monitored for Egyptian commercial opportunities.",
+      "therapeutic_area": "Cardio-Renal-Metabolic",
+      "secondary_therapeutic_areas": [],
+      "molecules": [],
+      "companies": [],
+      "brands": [],
+      "mechanisms": [
+        "Statin"
+      ],
+      "business_units": [
+        "Cluster"
+      ],
+      "is_competitor": true,
+      "global_stage": "APPROVED",
+      "global_stage_date": "2026-09-18",
+      "global_source": "EMA European Public Assessment Report (EPAR)",
+      "global_source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrokaul",
+      "evidence_level": 1,
+      "egypt_status": "STATUS_UNKNOWN",
+      "egypt_applicant": null,
+      "egypt_registration_number": null,
+      "egypt_evidence_url": null,
+      "egypt_last_verified": null,
+      "readiness_score": null,
+      "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
+      "readiness_components": [],
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
+      "confidence": "HIGH",
+      "executive_signal": true
+    },
+    {
+      "id": "reg_2026_20260918_41264",
       "event_year": 2026,
       "drug_name": "Ruxolitinib Viatris",
       "active_ingredient": "ruxolitinib hemifumarate",
@@ -1081,12 +1191,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260918_06451",
+      "id": "reg_2026_20260918_41332",
       "event_year": 2026,
       "drug_name": "Icotyde",
       "active_ingredient": "icotrokinra hydrochloride",
@@ -1117,12 +1227,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260911_10845",
+      "id": "reg_2026_20260911_85968",
       "event_year": 2026,
       "drug_name": "Pixclara",
       "active_ingredient": "floretyrosine F 18",
@@ -1153,12 +1263,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260911_71250",
+      "id": "reg_2026_20260911_77226",
       "event_year": 2026,
       "drug_name": "Isembyld",
       "active_ingredient": "apitegromab-mstn",
@@ -1189,12 +1299,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260904_06438",
+      "id": "reg_2026_20260904_71009",
       "event_year": 2026,
       "drug_name": "Etcamah",
       "active_ingredient": "camizestrant",
@@ -1225,12 +1335,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260903_91641",
+      "id": "reg_2026_20260903_70550",
       "event_year": 2026,
       "drug_name": "Zanvastro",
       "active_ingredient": "zilganersen",
@@ -1261,12 +1371,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260901_67951",
+      "id": "reg_2026_20260901_23495",
       "event_year": 2026,
       "drug_name": "Ondibta",
       "active_ingredient": "insulin glargine",
@@ -1301,12 +1411,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260828_04857",
+      "id": "reg_2026_20260828_63819",
       "event_year": 2026,
       "drug_name": "Mimrylo",
       "active_ingredient": "rusfertide",
@@ -1337,12 +1447,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260827_67090",
+      "id": "reg_2026_20260827_78403",
       "event_year": 2026,
       "drug_name": "Lisraya",
       "active_ingredient": "brepocitinib",
@@ -1373,12 +1483,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260826_44651",
+      "id": "reg_2026_20260826_32001",
       "event_year": 2026,
       "drug_name": "Rasonque",
       "active_ingredient": "daraxonrasib",
@@ -1409,12 +1519,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260820_23486",
+      "id": "reg_2026_20260820_82603",
       "event_year": 2026,
       "drug_name": "Hopledo",
       "active_ingredient": "levodopa;carbidopa",
@@ -1447,12 +1557,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260819_86238",
+      "id": "reg_2026_20260819_78661",
       "event_year": 2026,
       "drug_name": "Pasatru",
       "active_ingredient": "garetosmab-grts",
@@ -1483,12 +1593,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260813_06893",
+      "id": "reg_2026_20260813_99312",
       "event_year": 2026,
       "drug_name": "Zenbexus",
       "active_ingredient": "iberdomide",
@@ -1519,12 +1629,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260813_08778",
+      "id": "reg_2026_20260813_97825",
       "event_year": 2026,
       "drug_name": "Tauklarify",
       "active_ingredient": "florquinitau F 18",
@@ -1555,18 +1665,18 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260810_54333",
+      "id": "reg_2026_20260810_22077",
       "event_year": 2026,
       "drug_name": "Bovilis Lumpyvax",
       "active_ingredient": "Lumpy skin disease vaccine (live)",
-      "applicant": "Intervet International B.V.",
-      "indication_text": "For the prophylactic immunisation of cattle for the control of Lumpy skin disease.",
-      "summary_line1": "Novel 2026 therapeutic molecule (lumpy skin disease vaccine (live)) indicated for For the prophylactic immunisation of cattle for the control of Lumpy skin disease..",
+      "applicant": "Innovator Biopharma",
+      "indication_text": "",
+      "summary_line1": "Novel 2026 therapeutic molecule (lumpy skin disease vaccine (live)) indicated for novel therapeutic indication.",
       "summary_line2": "Specialty immunology asset evaluated for Egyptian private dermatology and autoimmune clinics.",
       "therapeutic_area": "Dermatology",
       "secondary_therapeutic_areas": [],
@@ -1577,7 +1687,7 @@ window.ZETA_REGULATORY_PIPELINE = {
       "business_units": [
         "GIT"
       ],
-      "is_competitor": true,
+      "is_competitor": false,
       "global_stage": "POSITIVE_REGULATORY_OPINION",
       "global_stage_date": "2026-08-10",
       "global_source": "EMA CHMP Positive Regulatory Opinion",
@@ -1597,12 +1707,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260805_68955",
+      "id": "reg_2026_20260805_87308",
       "event_year": 2026,
       "drug_name": "Orzeyful",
       "active_ingredient": "oveporexton",
@@ -1633,12 +1743,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260805_55643",
+      "id": "reg_2026_20260805_58538",
       "event_year": 2026,
       "drug_name": "Veblocema",
       "active_ingredient": "infliximab",
@@ -1669,12 +1779,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "WITHDRAWN (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": false
     },
     {
-      "id": "reg_2026_20260801_46596",
+      "id": "reg_2026_20260801_28144",
       "event_year": 2026,
       "drug_name": "Teduglutide Viatris",
       "active_ingredient": "teduglutide",
@@ -1707,12 +1817,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260801_09404",
+      "id": "reg_2026_20260801_37066",
       "event_year": 2026,
       "drug_name": "Teizeild",
       "active_ingredient": "teplizumab",
@@ -1743,12 +1853,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260724_55740",
+      "id": "reg_2026_20260724_12396",
       "event_year": 2026,
       "drug_name": "Simtriyo",
       "active_ingredient": "centanafadine",
@@ -1779,12 +1889,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260724_78144",
+      "id": "reg_2026_20260724_12787",
       "event_year": 2026,
       "drug_name": "Lytenava",
       "active_ingredient": "bevacizumab-vikg",
@@ -1815,12 +1925,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260723_11051",
+      "id": "reg_2026_20260723_38216",
       "event_year": 2026,
       "drug_name": "KemSu",
       "active_ingredient": "sufentanil;ketamine",
@@ -1857,12 +1967,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Under active regulatory evaluation (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": false
     },
     {
-      "id": "reg_2026_20260723_29903",
+      "id": "reg_2026_20260723_22653",
       "event_year": 2026,
       "drug_name": "Evlarco",
       "active_ingredient": "obicetrapib;ezetimibe",
@@ -1901,12 +2011,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260723_04896",
+      "id": "reg_2026_20260723_11194",
       "event_year": 2026,
       "drug_name": "Riociguat Accord",
       "active_ingredient": "riociguat",
@@ -1943,12 +2053,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260722_84223",
+      "id": "reg_2026_20260722_77275",
       "event_year": 2026,
       "drug_name": "Jideytro",
       "active_ingredient": "zidesamtinib",
@@ -1979,12 +2089,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260715_07087",
+      "id": "reg_2026_20260715_20811",
       "event_year": 2026,
       "drug_name": "Lipfendra",
       "active_ingredient": "enlicitide decanoate",
@@ -2015,12 +2125,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260715_78345",
+      "id": "reg_2026_20260715_50942",
       "event_year": 2026,
       "drug_name": "Liraglutide STADA",
       "active_ingredient": "liraglutide",
@@ -2058,12 +2168,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260715_87074",
+      "id": "reg_2026_20260715_31469",
       "event_year": 2026,
       "drug_name": "Ablymico",
       "active_ingredient": "liraglutide",
@@ -2098,12 +2208,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260714_39147",
+      "id": "reg_2026_20260714_79469",
       "event_year": 2026,
       "drug_name": "Revtorpyk",
       "active_ingredient": "gedatolisib",
@@ -2134,12 +2244,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260707_80576",
+      "id": "reg_2026_20260707_82181",
       "event_year": 2026,
       "drug_name": "Trutakna",
       "active_ingredient": "atacicept-vymj",
@@ -2170,12 +2280,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260626_79313",
+      "id": "reg_2026_20260626_55266",
       "event_year": 2026,
       "drug_name": "Lumvoa",
       "active_ingredient": "veligrotug-vvze",
@@ -2206,12 +2316,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260625_45082",
+      "id": "reg_2026_20260625_88225",
       "event_year": 2026,
       "drug_name": "Onswik",
       "active_ingredient": "Insulin efsitora alfa",
@@ -2250,12 +2360,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260619_69050",
+      "id": "reg_2026_20260619_54798",
       "event_year": 2026,
       "drug_name": "Palbociclib Viatris",
       "active_ingredient": "palbociclib",
@@ -2288,12 +2398,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260617_84763",
+      "id": "reg_2026_20260617_77511",
       "event_year": 2026,
       "drug_name": "Utebzi",
       "active_ingredient": "tebipenem pivoxil",
@@ -2324,12 +2434,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260612_45247",
+      "id": "reg_2026_20260612_86231",
       "event_year": 2026,
       "drug_name": "Ambelvist",
       "active_ingredient": "gadoquatrane",
@@ -2360,12 +2470,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260605_90857",
+      "id": "reg_2026_20260605_85511",
       "event_year": 2026,
       "drug_name": "Bysumlog",
       "active_ingredient": "insulin lispro",
@@ -2400,12 +2510,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260529_28231",
+      "id": "reg_2026_20260529_20315",
       "event_year": 2026,
       "drug_name": "Cypsedo",
       "active_ingredient": "cipepofol",
@@ -2436,12 +2546,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260529_81800",
+      "id": "reg_2026_20260529_26355",
       "event_year": 2026,
       "drug_name": "Xocova",
       "active_ingredient": "ensitrelvir",
@@ -2472,12 +2582,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260529_61695",
+      "id": "reg_2026_20260529_04757",
       "event_year": 2026,
       "drug_name": "Zaynich",
       "active_ingredient": "cefepime and zidebactam",
@@ -2508,12 +2618,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260529_08136",
+      "id": "reg_2026_20260529_10837",
       "event_year": 2026,
       "drug_name": "Bopediat",
       "active_ingredient": "furosemide",
@@ -2546,12 +2656,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260527_53081",
+      "id": "reg_2026_20260527_24407",
       "event_year": 2026,
       "drug_name": "Decnupaz",
       "active_ingredient": "pivekimab sunirine-pvzy",
@@ -2582,12 +2692,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260522_63046",
+      "id": "reg_2026_20260522_79570",
       "event_year": 2026,
       "drug_name": "Hepcludex",
       "active_ingredient": "bulevirtide-gmod",
@@ -2618,12 +2728,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260515_30397",
+      "id": "reg_2026_20260515_53808",
       "event_year": 2026,
       "drug_name": "Baxfendy",
       "active_ingredient": "baxdrostat",
@@ -2654,12 +2764,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260513_05851",
+      "id": "reg_2026_20260513_19341",
       "event_year": 2026,
       "drug_name": "Beqalzi",
       "active_ingredient": "sonrotoclax",
@@ -2690,12 +2800,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260511_67722",
+      "id": "reg_2026_20260511_42150",
       "event_year": 2026,
       "drug_name": "Scovella",
       "active_ingredient": "velagliflozin",
@@ -2734,12 +2844,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260501_82634",
+      "id": "reg_2026_20260501_99855",
       "event_year": 2026,
       "drug_name": "Veppanu",
       "active_ingredient": "vepdegestrant",
@@ -2770,12 +2880,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260427_75735",
+      "id": "reg_2026_20260427_44575",
       "event_year": 2026,
       "drug_name": "Dazparda",
       "active_ingredient": "insulin aspart",
@@ -2810,12 +2920,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260427_84120",
+      "id": "reg_2026_20260427_33719",
       "event_year": 2026,
       "drug_name": "Onerji",
       "active_ingredient": "levodopa;carbidopa",
@@ -2848,12 +2958,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260423_65182",
+      "id": "reg_2026_20260423_00333",
       "event_year": 2026,
       "drug_name": "Fubelv",
       "active_ingredient": "etanercept",
@@ -2886,12 +2996,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260420_49153",
+      "id": "reg_2026_20260420_39657",
       "event_year": 2026,
       "drug_name": "Idvynso",
       "active_ingredient": "doravirine and islatravir",
@@ -2922,12 +3032,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260420_60158",
+      "id": "reg_2026_20260420_98841",
       "event_year": 2026,
       "drug_name": "mCombriax",
       "active_ingredient": "influenza mRNA vaccine;COVID-19 mRNA vaccine",
@@ -2958,12 +3068,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260401_99809",
+      "id": "reg_2026_20260401_75445",
       "event_year": 2026,
       "drug_name": "Foundayo",
       "active_ingredient": "orforglipron",
@@ -2996,12 +3106,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260330_67618",
+      "id": "reg_2026_20260330_95855",
       "event_year": 2026,
       "drug_name": "Supemtek",
       "active_ingredient": "trivalent influenza vaccine (recombinant, prepared in cell culture)",
@@ -3032,12 +3142,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260326_23223",
+      "id": "reg_2026_20260326_41871",
       "event_year": 2026,
       "drug_name": "Awiqli",
       "active_ingredient": "insulin icodec-abae",
@@ -3070,12 +3180,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260326_52849",
+      "id": "reg_2026_20260326_78155",
       "event_year": 2026,
       "drug_name": "Kayshild",
       "active_ingredient": "semaglutide",
@@ -3113,12 +3223,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260326_33245",
+      "id": "reg_2026_20260326_79238",
       "event_year": 2026,
       "drug_name": "Fylrevy",
       "active_ingredient": "estetrol",
@@ -3151,12 +3261,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260325_79020",
+      "id": "reg_2026_20260325_97936",
       "event_year": 2026,
       "drug_name": "Lifyorli",
       "active_ingredient": "relacorilant",
@@ -3187,12 +3297,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260325_76064",
+      "id": "reg_2026_20260325_63055",
       "event_year": 2026,
       "drug_name": "Blarcamesine Anavex",
       "active_ingredient": "blarcamesine",
@@ -3223,12 +3333,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "WITHDRAWN (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": false
     },
     {
-      "id": "reg_2026_20260324_89279",
+      "id": "reg_2026_20260324_81397",
       "event_year": 2026,
       "drug_name": "Avlayah",
       "active_ingredient": "tividenofusp alfa-eknm",
@@ -3259,12 +3369,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260317_06451",
+      "id": "reg_2026_20260317_41332",
       "event_year": 2026,
       "drug_name": "Icotyde",
       "active_ingredient": "icotrokinra",
@@ -3295,12 +3405,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260317_46431",
+      "id": "reg_2026_20260317_85243",
       "event_year": 2026,
       "drug_name": "Lynavoy",
       "active_ingredient": "linerixibat",
@@ -3331,12 +3441,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260227_27397",
+      "id": "reg_2026_20260227_52244",
       "event_year": 2026,
       "drug_name": "Yuviwel",
       "active_ingredient": "navepegritide",
@@ -3367,12 +3477,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260223_45210",
+      "id": "reg_2026_20260223_07036",
       "event_year": 2026,
       "drug_name": "Loargys",
       "active_ingredient": "pegzilarginase-nbln",
@@ -3403,12 +3513,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260220_10434",
+      "id": "reg_2026_20260220_73082",
       "event_year": 2026,
       "drug_name": "Bysanti",
       "active_ingredient": "milsaperidone",
@@ -3439,12 +3549,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260212_58123",
+      "id": "reg_2026_20260212_14098",
       "event_year": 2026,
       "drug_name": "Adquey",
       "active_ingredient": "difamilast",
@@ -3475,12 +3585,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260119_20934",
+      "id": "reg_2026_20260119_15216",
       "event_year": 2026,
       "drug_name": "Aqneursa",
       "active_ingredient": "L-acetylleucine",
@@ -3511,12 +3621,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260112_34047",
+      "id": "reg_2026_20260112_78195",
       "event_year": 2026,
       "drug_name": "Zycubo",
       "active_ingredient": "copper histidinate",
@@ -3547,14 +3657,14 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     }
   ],
   "tier1_global_regulatory_2026": [
     {
-      "id": "reg_2026_20261211_10858",
+      "id": "reg_2026_20261211_23683",
       "event_year": 2026,
       "drug_name": "Inijaq",
       "active_ingredient": "tofacitinib",
@@ -3585,12 +3695,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261211_33244",
+      "id": "reg_2026_20261211_74659",
       "event_year": 2026,
       "drug_name": "Povofortay",
       "active_ingredient": "povorcitinib",
@@ -3621,12 +3731,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261211_85822",
+      "id": "reg_2026_20261211_21327",
       "event_year": 2026,
       "drug_name": "Donrafylix",
       "active_ingredient": "insulin aspart",
@@ -3665,12 +3775,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261211_63541",
+      "id": "reg_2026_20261211_39286",
       "event_year": 2026,
       "drug_name": "Garzulys",
       "active_ingredient": "insulin aspart",
@@ -3709,12 +3819,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261211_76083",
+      "id": "reg_2026_20261211_88593",
       "event_year": 2026,
       "drug_name": "Ruxolitinib Krka",
       "active_ingredient": "ruxolitinib",
@@ -3751,12 +3861,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261202_56707",
+      "id": "reg_2026_20261202_49347",
       "event_year": 2026,
       "drug_name": "mNexspike",
       "active_ingredient": "COVID-19 mRNA vaccine",
@@ -3787,12 +3897,84 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261118_77498",
+      "id": "reg_2026_20261124_43203",
+      "event_year": 2026,
+      "drug_name": "Ekitna",
+      "active_ingredient": "bezuclastinib",
+      "applicant": "Innovator Biopharma",
+      "indication_text": "To treat advanced gastrointestinal stromal tumors, in combination with sunitinib, in adults who have received prior treatment with imatinib",
+      "summary_line1": "Novel 2026 therapeutic molecule (bezuclastinib) indicated for advanced gastrointestinal stromal tumors, in combination with sunitinib, in adults who have received prior treatment with imatinib.",
+      "summary_line2": "Strategic targeted oncology milestone tracking precision therapy paradigms in Egyptian cancer centers.",
+      "therapeutic_area": "Oncology & Hematology",
+      "secondary_therapeutic_areas": [],
+      "molecules": [],
+      "companies": [],
+      "brands": [],
+      "mechanisms": [],
+      "business_units": [
+        "Corporate"
+      ],
+      "is_competitor": false,
+      "global_stage": "APPROVED",
+      "global_stage_date": "2026-11-24",
+      "global_source": "FDA Official Novel Drug Approval (2026)",
+      "global_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "evidence_level": 1,
+      "egypt_status": "STATUS_UNKNOWN",
+      "egypt_applicant": null,
+      "egypt_registration_number": null,
+      "egypt_evidence_url": null,
+      "egypt_last_verified": null,
+      "readiness_score": null,
+      "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
+      "readiness_components": [],
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
+      "confidence": "HIGH",
+      "executive_signal": true
+    },
+    {
+      "id": "reg_2026_20261123_89620",
+      "event_year": 2026,
+      "drug_name": "Welgemda",
+      "active_ingredient": "ribitol",
+      "applicant": "Innovator Biopharma",
+      "indication_text": "To treat limb-girdle muscular dystrophy type 2I/R9",
+      "summary_line1": "Novel 2026 therapeutic molecule (ribitol) indicated for limb-girdle muscular dystrophy type 2I/R9.",
+      "summary_line2": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
+      "therapeutic_area": "Specialty Care & Novel Biologics",
+      "secondary_therapeutic_areas": [],
+      "molecules": [],
+      "companies": [],
+      "brands": [],
+      "mechanisms": [],
+      "business_units": [
+        "Corporate"
+      ],
+      "is_competitor": false,
+      "global_stage": "APPROVED",
+      "global_stage_date": "2026-11-23",
+      "global_source": "FDA Official Novel Drug Approval (2026)",
+      "global_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "evidence_level": 1,
+      "egypt_status": "STATUS_UNKNOWN",
+      "egypt_applicant": null,
+      "egypt_registration_number": null,
+      "egypt_evidence_url": null,
+      "egypt_last_verified": null,
+      "readiness_score": null,
+      "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
+      "readiness_components": [],
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
+      "confidence": "HIGH",
+      "executive_signal": true
+    },
+    {
+      "id": "reg_2026_20261118_62221",
       "event_year": 2026,
       "drug_name": "Livsayis",
       "active_ingredient": "cemdisiran",
@@ -3823,12 +4005,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261118_90521",
+      "id": "reg_2026_20261118_05483",
       "event_year": 2026,
       "drug_name": "Infilbray",
       "active_ingredient": "venglustat",
@@ -3859,12 +4041,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261117_28848",
+      "id": "reg_2026_20261117_26619",
       "event_year": 2026,
       "drug_name": "Lembaz",
       "active_ingredient": "adrabetadex",
@@ -3895,12 +4077,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261117_58868",
+      "id": "reg_2026_20261117_01579",
       "event_year": 2026,
       "drug_name": "Nelkarmi",
       "active_ingredient": "neladalkib",
@@ -3931,12 +4113,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261116_43551",
+      "id": "reg_2026_20261116_30622",
       "event_year": 2026,
       "drug_name": "Wilserdly",
       "active_ingredient": "giredestrant",
@@ -3967,12 +4149,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261113_22535",
+      "id": "reg_2026_20261113_74281",
       "event_year": 2026,
       "drug_name": "Klygefa",
       "active_ingredient": "gefurulimab-gaks",
@@ -4003,12 +4185,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261113_15403",
+      "id": "reg_2026_20261113_13535",
       "event_year": 2026,
       "drug_name": "Pimjetmi",
       "active_ingredient": "pimicotinib",
@@ -4039,12 +4221,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261109_78946",
+      "id": "reg_2026_20261109_46384",
       "event_year": 2026,
       "drug_name": "Sunharbo",
       "active_ingredient": "asundexian",
@@ -4075,12 +4257,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261020_17126",
+      "id": "reg_2026_20261020_09713",
       "event_year": 2026,
       "drug_name": "Hibsago",
       "active_ingredient": "bepirovirsen&nbsp;",
@@ -4111,12 +4293,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261015_18156",
+      "id": "reg_2026_20261015_96336",
       "event_year": 2026,
       "drug_name": "Neuzafy",
       "active_ingredient": "filgrastim",
@@ -4153,12 +4335,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261015_99809",
+      "id": "reg_2026_20261015_75445",
       "event_year": 2026,
       "drug_name": "Foundayo",
       "active_ingredient": "Orforglipron",
@@ -4204,12 +4386,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "EDA under-registration evidence: https://clinicaltrials.gov/study/NCT05869903"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261015_91714",
+      "id": "reg_2026_20261015_28685",
       "event_year": 2026,
       "drug_name": "Kizfizo",
       "active_ingredient": "temozolomide",
@@ -4246,12 +4428,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261015_27397",
+      "id": "reg_2026_20261015_52244",
       "event_year": 2026,
       "drug_name": "Yuviwel",
       "active_ingredient": "Navepegritide",
@@ -4288,12 +4470,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261009_87715",
+      "id": "reg_2026_20261009_91736",
       "event_year": 2026,
       "drug_name": "Hovilpri",
       "active_ingredient": "pritelivir",
@@ -4324,12 +4506,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20261002_38872",
+      "id": "reg_2026_20261002_98443",
       "event_year": 2026,
       "drug_name": "Gotenfia",
       "active_ingredient": "golimumab",
@@ -4362,12 +4544,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260928_51467",
+      "id": "reg_2026_20260928_31858",
       "event_year": 2026,
       "drug_name": "Emcitate",
       "active_ingredient": "tiratricol",
@@ -4398,12 +4580,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260925_57176",
+      "id": "reg_2026_20260925_55983",
       "event_year": 2026,
       "drug_name": "Atebrioz&nbsp;",
       "active_ingredient": "zilurgisertib",
@@ -4434,12 +4616,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260925_93450",
+      "id": "reg_2026_20260925_17615",
       "event_year": 2026,
       "drug_name": "Juvmo",
       "active_ingredient": "tavapadon",
@@ -4470,12 +4652,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260923_69879",
+      "id": "reg_2026_20260923_69914",
       "event_year": 2026,
       "drug_name": "Lyrfigtu",
       "active_ingredient": "lirafugratinib",
@@ -4506,12 +4688,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260923_45082",
+      "id": "reg_2026_20260923_88225",
       "event_year": 2026,
       "drug_name": "Onswik",
       "active_ingredient": "insulin efsitora alfa-gobe",
@@ -4544,12 +4726,50 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260918_51640",
+      "id": "reg_2026_20260918_38476",
+      "event_year": 2026,
+      "drug_name": "Lyrokaul",
+      "active_ingredient": "lerodalcibep",
+      "applicant": "LIB Therapeutics B.V.",
+      "indication_text": "Lyrokaul is indicated in adults with primary hypercholesterolaemia (heterozygous familial (HeFH) and non-familial) or mixed dyslipidaemia as an adjunct to diet:  in combination with a statin or statin with other lipid-lowering therapies in patients unable to reach low-density lipoprotein cholesterol (LDL-C) goals with the maximum tolerated dose of a statin, or alone or in combination with other lipid-lowering therapies in patients who are statin intolerant or for whom a statin is contraindicated.",
+      "summary_line1": "Novel 2026 therapeutic molecule (lerodalcibep) indicated for Lyrokaul is indicated in adults with primary hypercholesterolaemia (heterozygous familial (HeFH) and non-familial) or mixed dyslipidaemia as an adjunct to diet:  in combination with a statin or statin with other lipid-lowering therapies in patients unable to reach low-density lipoprotein cholesterol (LDL-C) goals with the maximum tolerated dose of a statin, or alone or in combination with other lipid-lowering therapies in patients who are statin intolerant or for whom a statin is contraindicated..",
+      "summary_line2": "2026 global regulatory milestone by LIB Therapeutics B.V. monitored for Egyptian commercial opportunities.",
+      "therapeutic_area": "Cardio-Renal-Metabolic",
+      "secondary_therapeutic_areas": [],
+      "molecules": [],
+      "companies": [],
+      "brands": [],
+      "mechanisms": [
+        "Statin"
+      ],
+      "business_units": [
+        "Cluster"
+      ],
+      "is_competitor": true,
+      "global_stage": "APPROVED",
+      "global_stage_date": "2026-09-18",
+      "global_source": "EMA European Public Assessment Report (EPAR)",
+      "global_source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrokaul",
+      "evidence_level": 1,
+      "egypt_status": "STATUS_UNKNOWN",
+      "egypt_applicant": null,
+      "egypt_registration_number": null,
+      "egypt_evidence_url": null,
+      "egypt_last_verified": null,
+      "readiness_score": null,
+      "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
+      "readiness_components": [],
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
+      "confidence": "HIGH",
+      "executive_signal": true
+    },
+    {
+      "id": "reg_2026_20260918_41264",
       "event_year": 2026,
       "drug_name": "Ruxolitinib Viatris",
       "active_ingredient": "ruxolitinib hemifumarate",
@@ -4582,12 +4802,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260918_06451",
+      "id": "reg_2026_20260918_41332",
       "event_year": 2026,
       "drug_name": "Icotyde",
       "active_ingredient": "icotrokinra hydrochloride",
@@ -4618,12 +4838,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260911_10845",
+      "id": "reg_2026_20260911_85968",
       "event_year": 2026,
       "drug_name": "Pixclara",
       "active_ingredient": "floretyrosine F 18",
@@ -4654,12 +4874,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260911_71250",
+      "id": "reg_2026_20260911_77226",
       "event_year": 2026,
       "drug_name": "Isembyld",
       "active_ingredient": "apitegromab-mstn",
@@ -4690,12 +4910,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260904_06438",
+      "id": "reg_2026_20260904_71009",
       "event_year": 2026,
       "drug_name": "Etcamah",
       "active_ingredient": "camizestrant",
@@ -4726,12 +4946,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260903_91641",
+      "id": "reg_2026_20260903_70550",
       "event_year": 2026,
       "drug_name": "Zanvastro",
       "active_ingredient": "zilganersen",
@@ -4762,12 +4982,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260901_67951",
+      "id": "reg_2026_20260901_23495",
       "event_year": 2026,
       "drug_name": "Ondibta",
       "active_ingredient": "insulin glargine",
@@ -4802,12 +5022,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260828_04857",
+      "id": "reg_2026_20260828_63819",
       "event_year": 2026,
       "drug_name": "Mimrylo",
       "active_ingredient": "rusfertide",
@@ -4838,12 +5058,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260827_67090",
+      "id": "reg_2026_20260827_78403",
       "event_year": 2026,
       "drug_name": "Lisraya",
       "active_ingredient": "brepocitinib",
@@ -4874,12 +5094,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260826_44651",
+      "id": "reg_2026_20260826_32001",
       "event_year": 2026,
       "drug_name": "Rasonque",
       "active_ingredient": "daraxonrasib",
@@ -4910,12 +5130,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260820_23486",
+      "id": "reg_2026_20260820_82603",
       "event_year": 2026,
       "drug_name": "Hopledo",
       "active_ingredient": "levodopa;carbidopa",
@@ -4948,12 +5168,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260819_86238",
+      "id": "reg_2026_20260819_78661",
       "event_year": 2026,
       "drug_name": "Pasatru",
       "active_ingredient": "garetosmab-grts",
@@ -4984,12 +5204,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260813_06893",
+      "id": "reg_2026_20260813_99312",
       "event_year": 2026,
       "drug_name": "Zenbexus",
       "active_ingredient": "iberdomide",
@@ -5020,12 +5240,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260813_08778",
+      "id": "reg_2026_20260813_97825",
       "event_year": 2026,
       "drug_name": "Tauklarify",
       "active_ingredient": "florquinitau F 18",
@@ -5056,18 +5276,18 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260810_54333",
+      "id": "reg_2026_20260810_22077",
       "event_year": 2026,
       "drug_name": "Bovilis Lumpyvax",
       "active_ingredient": "Lumpy skin disease vaccine (live)",
-      "applicant": "Intervet International B.V.",
-      "indication_text": "For the prophylactic immunisation of cattle for the control of Lumpy skin disease.",
-      "summary_line1": "Novel 2026 therapeutic molecule (lumpy skin disease vaccine (live)) indicated for For the prophylactic immunisation of cattle for the control of Lumpy skin disease..",
+      "applicant": "Innovator Biopharma",
+      "indication_text": "",
+      "summary_line1": "Novel 2026 therapeutic molecule (lumpy skin disease vaccine (live)) indicated for novel therapeutic indication.",
       "summary_line2": "Specialty immunology asset evaluated for Egyptian private dermatology and autoimmune clinics.",
       "therapeutic_area": "Dermatology",
       "secondary_therapeutic_areas": [],
@@ -5078,7 +5298,7 @@ window.ZETA_REGULATORY_PIPELINE = {
       "business_units": [
         "GIT"
       ],
-      "is_competitor": true,
+      "is_competitor": false,
       "global_stage": "POSITIVE_REGULATORY_OPINION",
       "global_stage_date": "2026-08-10",
       "global_source": "EMA CHMP Positive Regulatory Opinion",
@@ -5098,12 +5318,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260805_68955",
+      "id": "reg_2026_20260805_87308",
       "event_year": 2026,
       "drug_name": "Orzeyful",
       "active_ingredient": "oveporexton",
@@ -5134,12 +5354,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260805_55643",
+      "id": "reg_2026_20260805_58538",
       "event_year": 2026,
       "drug_name": "Veblocema",
       "active_ingredient": "infliximab",
@@ -5170,12 +5390,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "WITHDRAWN (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": false
     },
     {
-      "id": "reg_2026_20260801_46596",
+      "id": "reg_2026_20260801_28144",
       "event_year": 2026,
       "drug_name": "Teduglutide Viatris",
       "active_ingredient": "teduglutide",
@@ -5208,12 +5428,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260801_09404",
+      "id": "reg_2026_20260801_37066",
       "event_year": 2026,
       "drug_name": "Teizeild",
       "active_ingredient": "teplizumab",
@@ -5244,12 +5464,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260724_55740",
+      "id": "reg_2026_20260724_12396",
       "event_year": 2026,
       "drug_name": "Simtriyo",
       "active_ingredient": "centanafadine",
@@ -5280,12 +5500,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260724_78144",
+      "id": "reg_2026_20260724_12787",
       "event_year": 2026,
       "drug_name": "Lytenava",
       "active_ingredient": "bevacizumab-vikg",
@@ -5316,12 +5536,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260723_11051",
+      "id": "reg_2026_20260723_38216",
       "event_year": 2026,
       "drug_name": "KemSu",
       "active_ingredient": "sufentanil;ketamine",
@@ -5358,12 +5578,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Under active regulatory evaluation (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": false
     },
     {
-      "id": "reg_2026_20260723_29903",
+      "id": "reg_2026_20260723_22653",
       "event_year": 2026,
       "drug_name": "Evlarco",
       "active_ingredient": "obicetrapib;ezetimibe",
@@ -5402,12 +5622,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260723_04896",
+      "id": "reg_2026_20260723_11194",
       "event_year": 2026,
       "drug_name": "Riociguat Accord",
       "active_ingredient": "riociguat",
@@ -5444,12 +5664,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260722_84223",
+      "id": "reg_2026_20260722_77275",
       "event_year": 2026,
       "drug_name": "Jideytro",
       "active_ingredient": "zidesamtinib",
@@ -5480,12 +5700,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260715_07087",
+      "id": "reg_2026_20260715_20811",
       "event_year": 2026,
       "drug_name": "Lipfendra",
       "active_ingredient": "enlicitide decanoate",
@@ -5516,12 +5736,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260715_78345",
+      "id": "reg_2026_20260715_50942",
       "event_year": 2026,
       "drug_name": "Liraglutide STADA",
       "active_ingredient": "liraglutide",
@@ -5559,12 +5779,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260715_87074",
+      "id": "reg_2026_20260715_31469",
       "event_year": 2026,
       "drug_name": "Ablymico",
       "active_ingredient": "liraglutide",
@@ -5599,12 +5819,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260714_39147",
+      "id": "reg_2026_20260714_79469",
       "event_year": 2026,
       "drug_name": "Revtorpyk",
       "active_ingredient": "gedatolisib",
@@ -5635,12 +5855,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260707_80576",
+      "id": "reg_2026_20260707_82181",
       "event_year": 2026,
       "drug_name": "Trutakna",
       "active_ingredient": "atacicept-vymj",
@@ -5671,12 +5891,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260626_79313",
+      "id": "reg_2026_20260626_55266",
       "event_year": 2026,
       "drug_name": "Lumvoa",
       "active_ingredient": "veligrotug-vvze",
@@ -5707,12 +5927,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260625_45082",
+      "id": "reg_2026_20260625_88225",
       "event_year": 2026,
       "drug_name": "Onswik",
       "active_ingredient": "Insulin efsitora alfa",
@@ -5751,12 +5971,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260619_69050",
+      "id": "reg_2026_20260619_54798",
       "event_year": 2026,
       "drug_name": "Palbociclib Viatris",
       "active_ingredient": "palbociclib",
@@ -5789,12 +6009,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260617_84763",
+      "id": "reg_2026_20260617_77511",
       "event_year": 2026,
       "drug_name": "Utebzi",
       "active_ingredient": "tebipenem pivoxil",
@@ -5825,12 +6045,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260612_45247",
+      "id": "reg_2026_20260612_86231",
       "event_year": 2026,
       "drug_name": "Ambelvist",
       "active_ingredient": "gadoquatrane",
@@ -5861,12 +6081,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260605_90857",
+      "id": "reg_2026_20260605_85511",
       "event_year": 2026,
       "drug_name": "Bysumlog",
       "active_ingredient": "insulin lispro",
@@ -5901,12 +6121,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260529_28231",
+      "id": "reg_2026_20260529_20315",
       "event_year": 2026,
       "drug_name": "Cypsedo",
       "active_ingredient": "cipepofol",
@@ -5937,12 +6157,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260529_81800",
+      "id": "reg_2026_20260529_26355",
       "event_year": 2026,
       "drug_name": "Xocova",
       "active_ingredient": "ensitrelvir",
@@ -5973,12 +6193,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260529_61695",
+      "id": "reg_2026_20260529_04757",
       "event_year": 2026,
       "drug_name": "Zaynich",
       "active_ingredient": "cefepime and zidebactam",
@@ -6009,12 +6229,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260529_08136",
+      "id": "reg_2026_20260529_10837",
       "event_year": 2026,
       "drug_name": "Bopediat",
       "active_ingredient": "furosemide",
@@ -6047,12 +6267,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260527_53081",
+      "id": "reg_2026_20260527_24407",
       "event_year": 2026,
       "drug_name": "Decnupaz",
       "active_ingredient": "pivekimab sunirine-pvzy",
@@ -6083,12 +6303,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260522_63046",
+      "id": "reg_2026_20260522_79570",
       "event_year": 2026,
       "drug_name": "Hepcludex",
       "active_ingredient": "bulevirtide-gmod",
@@ -6119,12 +6339,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260515_30397",
+      "id": "reg_2026_20260515_53808",
       "event_year": 2026,
       "drug_name": "Baxfendy",
       "active_ingredient": "baxdrostat",
@@ -6155,12 +6375,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260513_05851",
+      "id": "reg_2026_20260513_19341",
       "event_year": 2026,
       "drug_name": "Beqalzi",
       "active_ingredient": "sonrotoclax",
@@ -6191,12 +6411,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260511_67722",
+      "id": "reg_2026_20260511_42150",
       "event_year": 2026,
       "drug_name": "Scovella",
       "active_ingredient": "velagliflozin",
@@ -6235,12 +6455,12 @@ window.ZETA_REGULATORY_PIPELINE = {
           "reason": "Positive regulatory opinion adopted (evidenced)"
         }
       ],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260501_82634",
+      "id": "reg_2026_20260501_99855",
       "event_year": 2026,
       "drug_name": "Veppanu",
       "active_ingredient": "vepdegestrant",
@@ -6271,12 +6491,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260427_75735",
+      "id": "reg_2026_20260427_44575",
       "event_year": 2026,
       "drug_name": "Dazparda",
       "active_ingredient": "insulin aspart",
@@ -6311,12 +6531,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260427_84120",
+      "id": "reg_2026_20260427_33719",
       "event_year": 2026,
       "drug_name": "Onerji",
       "active_ingredient": "levodopa;carbidopa",
@@ -6349,12 +6569,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260423_65182",
+      "id": "reg_2026_20260423_00333",
       "event_year": 2026,
       "drug_name": "Fubelv",
       "active_ingredient": "etanercept",
@@ -6387,12 +6607,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260420_49153",
+      "id": "reg_2026_20260420_39657",
       "event_year": 2026,
       "drug_name": "Idvynso",
       "active_ingredient": "doravirine and islatravir",
@@ -6423,12 +6643,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260420_60158",
+      "id": "reg_2026_20260420_98841",
       "event_year": 2026,
       "drug_name": "mCombriax",
       "active_ingredient": "influenza mRNA vaccine;COVID-19 mRNA vaccine",
@@ -6459,12 +6679,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260401_99809",
+      "id": "reg_2026_20260401_75445",
       "event_year": 2026,
       "drug_name": "Foundayo",
       "active_ingredient": "orforglipron",
@@ -6497,12 +6717,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260330_67618",
+      "id": "reg_2026_20260330_95855",
       "event_year": 2026,
       "drug_name": "Supemtek",
       "active_ingredient": "trivalent influenza vaccine (recombinant, prepared in cell culture)",
@@ -6533,12 +6753,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260326_23223",
+      "id": "reg_2026_20260326_41871",
       "event_year": 2026,
       "drug_name": "Awiqli",
       "active_ingredient": "insulin icodec-abae",
@@ -6571,12 +6791,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260326_52849",
+      "id": "reg_2026_20260326_78155",
       "event_year": 2026,
       "drug_name": "Kayshild",
       "active_ingredient": "semaglutide",
@@ -6614,12 +6834,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260326_33245",
+      "id": "reg_2026_20260326_79238",
       "event_year": 2026,
       "drug_name": "Fylrevy",
       "active_ingredient": "estetrol",
@@ -6652,12 +6872,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260325_79020",
+      "id": "reg_2026_20260325_97936",
       "event_year": 2026,
       "drug_name": "Lifyorli",
       "active_ingredient": "relacorilant",
@@ -6688,12 +6908,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260325_76064",
+      "id": "reg_2026_20260325_63055",
       "event_year": 2026,
       "drug_name": "Blarcamesine Anavex",
       "active_ingredient": "blarcamesine",
@@ -6724,12 +6944,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "WITHDRAWN (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": false
     },
     {
-      "id": "reg_2026_20260324_89279",
+      "id": "reg_2026_20260324_81397",
       "event_year": 2026,
       "drug_name": "Avlayah",
       "active_ingredient": "tividenofusp alfa-eknm",
@@ -6760,12 +6980,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260317_06451",
+      "id": "reg_2026_20260317_41332",
       "event_year": 2026,
       "drug_name": "Icotyde",
       "active_ingredient": "icotrokinra",
@@ -6796,12 +7016,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260317_46431",
+      "id": "reg_2026_20260317_85243",
       "event_year": 2026,
       "drug_name": "Lynavoy",
       "active_ingredient": "linerixibat",
@@ -6832,12 +7052,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260227_27397",
+      "id": "reg_2026_20260227_52244",
       "event_year": 2026,
       "drug_name": "Yuviwel",
       "active_ingredient": "navepegritide",
@@ -6868,12 +7088,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260223_45210",
+      "id": "reg_2026_20260223_07036",
       "event_year": 2026,
       "drug_name": "Loargys",
       "active_ingredient": "pegzilarginase-nbln",
@@ -6904,12 +7124,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260220_10434",
+      "id": "reg_2026_20260220_73082",
       "event_year": 2026,
       "drug_name": "Bysanti",
       "active_ingredient": "milsaperidone",
@@ -6940,12 +7160,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260212_58123",
+      "id": "reg_2026_20260212_14098",
       "event_year": 2026,
       "drug_name": "Adquey",
       "active_ingredient": "difamilast",
@@ -6976,12 +7196,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260119_20934",
+      "id": "reg_2026_20260119_15216",
       "event_year": 2026,
       "drug_name": "Aqneursa",
       "active_ingredient": "L-acetylleucine",
@@ -7012,12 +7232,12 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     },
     {
-      "id": "reg_2026_20260112_34047",
+      "id": "reg_2026_20260112_78195",
       "event_year": 2026,
       "drug_name": "Zycubo",
       "active_ingredient": "copper histidinate",
@@ -7048,7 +7268,7 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": null,
       "readiness_bucket": "APPROVED (terminal — readiness score not applicable)",
       "readiness_components": [],
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH",
       "executive_signal": true
     }
@@ -7275,7 +7495,7 @@ window.ZETA_REGULATORY_PIPELINE = {
   ],
   "tier4_egypt_watchlist_2026": [
     {
-      "id": "wl_2026_reg_2026_20261015_99809",
+      "id": "wl_2026_reg_2026_20261015_75445",
       "event_year": 2026,
       "drug_name": "Foundayo",
       "active_ingredient": "Orforglipron",
@@ -7291,11 +7511,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 85,
       "readiness_bucket": "HIGH PROBABILITY",
       "strategic_rationale": "Market disruptor removing cold-chain and injection barriers; transformative oral incretin opportunity in Egypt.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20260904_06438",
+      "id": "wl_2026_reg_2026_20260904_71009",
       "event_year": 2026,
       "drug_name": "Etcamah",
       "active_ingredient": "camizestrant",
@@ -7311,11 +7531,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 85,
       "readiness_bucket": "HIGH PROBABILITY",
       "strategic_rationale": "Targeted oncology asset overcoming resistance; crucial benchmark for expanding oncology therapies in Egypt.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20260827_67090",
+      "id": "wl_2026_reg_2026_20260827_78403",
       "event_year": 2026,
       "drug_name": "Lisraya",
       "active_ingredient": "brepocitinib",
@@ -7331,11 +7551,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 85,
       "readiness_bucket": "HIGH PROBABILITY",
       "strategic_rationale": "Niche specialty immunology asset addressing high unmet need with significant pricing power in Egypt.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20260617_84763",
+      "id": "wl_2026_reg_2026_20260617_77511",
       "event_year": 2026,
       "drug_name": "Utebzi",
       "active_ingredient": "tebipenem pivoxil",
@@ -7351,11 +7571,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 85,
       "readiness_bucket": "HIGH PROBABILITY",
       "strategic_rationale": "Major hospital IV-to-oral switch driver; prime candidate for Zeta’s institutional and anti-infective portfolio.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20260515_30397",
+      "id": "wl_2026_reg_2026_20260515_53808",
       "event_year": 2026,
       "drug_name": "Baxfendy",
       "active_ingredient": "baxdrostat",
@@ -7371,11 +7591,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 85,
       "readiness_bucket": "HIGH PROBABILITY",
       "strategic_rationale": "Breakthrough entry addressing Egypt’s vast uncontrolled hypertensive patient pool on 3+ medications.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20260326_23223",
+      "id": "wl_2026_reg_2026_20260326_41871",
       "event_year": 2026,
       "drug_name": "Awiqli",
       "active_ingredient": "insulin icodec-abae",
@@ -7391,11 +7611,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 85,
       "readiness_bucket": "HIGH PROBABILITY",
       "strategic_rationale": "Revolutionary adherence enhancer; core strategic intelligence for Zeta’s insulin and diabetes portfolio.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261211_10858",
+      "id": "wl_2026_reg_2026_20261211_23683",
       "event_year": 2026,
       "drug_name": "Inijaq",
       "active_ingredient": "tofacitinib",
@@ -7411,11 +7631,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "Direct commercial benchmark for Zeta’s gastrointestinal franchise and market leadership in Egypt.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261211_33244",
+      "id": "wl_2026_reg_2026_20261211_74659",
       "event_year": 2026,
       "drug_name": "Povofortay",
       "active_ingredient": "povorcitinib",
@@ -7431,11 +7651,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "Specialty immunology asset evaluated for Egyptian private dermatology and autoimmune clinics.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261211_85822",
+      "id": "wl_2026_reg_2026_20261211_21327",
       "event_year": 2026,
       "drug_name": "Donrafylix",
       "active_ingredient": "insulin aspart",
@@ -7451,11 +7671,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by Kuraci monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261211_76083",
+      "id": "wl_2026_reg_2026_20261211_88593",
       "event_year": 2026,
       "drug_name": "Ruxolitinib Krka",
       "active_ingredient": "ruxolitinib",
@@ -7471,11 +7691,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by KRKA tovarna zdravil d.d. Novo mesto monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261202_56707",
+      "id": "wl_2026_reg_2026_20261202_49347",
       "event_year": 2026,
       "drug_name": "mNexspike",
       "active_ingredient": "COVID-19 mRNA vaccine",
@@ -7491,11 +7711,51 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by Moderna Biotech Spain, S.L. monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261118_77498",
+      "id": "wl_2026_reg_2026_20261124_43203",
+      "event_year": 2026,
+      "drug_name": "Ekitna",
+      "active_ingredient": "bezuclastinib",
+      "originator_company": "Innovator Biopharma",
+      "therapeutic_area": "Oncology & Hematology",
+      "global_milestone": "APPROVED (2026-11-24)",
+      "global_stage_date": "2026-11-24",
+      "global_source": "FDA Official Novel Drug Approval (2026)",
+      "global_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "summary_line1": "Novel 2026 therapeutic molecule (bezuclastinib) indicated for advanced gastrointestinal stromal tumors, in combination with sunitinib, in adults who have received prior treatment with imatinib.",
+      "summary_line2": "Strategic targeted oncology milestone tracking precision therapy paradigms in Egyptian cancer centers.",
+      "egypt_entry_status": "NOT CONFIRMED IN EGYPT — WATCHLIST 2026",
+      "readiness_score": 70,
+      "readiness_bucket": "ADVANCED PIPELINE",
+      "strategic_rationale": "Strategic targeted oncology milestone tracking precision therapy paradigms in Egyptian cancer centers.",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "wl_2026_reg_2026_20261123_89620",
+      "event_year": 2026,
+      "drug_name": "Welgemda",
+      "active_ingredient": "ribitol",
+      "originator_company": "Innovator Biopharma",
+      "therapeutic_area": "Specialty Care & Novel Biologics",
+      "global_milestone": "APPROVED (2026-11-23)",
+      "global_stage_date": "2026-11-23",
+      "global_source": "FDA Official Novel Drug Approval (2026)",
+      "global_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "summary_line1": "Novel 2026 therapeutic molecule (ribitol) indicated for limb-girdle muscular dystrophy type 2I/R9.",
+      "summary_line2": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
+      "egypt_entry_status": "NOT CONFIRMED IN EGYPT — WATCHLIST 2026",
+      "readiness_score": 70,
+      "readiness_bucket": "ADVANCED PIPELINE",
+      "strategic_rationale": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "wl_2026_reg_2026_20261118_62221",
       "event_year": 2026,
       "drug_name": "Livsayis",
       "active_ingredient": "cemdisiran",
@@ -7511,11 +7771,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261118_90521",
+      "id": "wl_2026_reg_2026_20261118_05483",
       "event_year": 2026,
       "drug_name": "Infilbray",
       "active_ingredient": "venglustat",
@@ -7531,11 +7791,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261117_28848",
+      "id": "wl_2026_reg_2026_20261117_26619",
       "event_year": 2026,
       "drug_name": "Lembaz",
       "active_ingredient": "adrabetadex",
@@ -7551,11 +7811,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261117_58868",
+      "id": "wl_2026_reg_2026_20261117_01579",
       "event_year": 2026,
       "drug_name": "Nelkarmi",
       "active_ingredient": "neladalkib",
@@ -7571,11 +7831,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "Strategic targeted oncology milestone tracking precision therapy paradigms in Egyptian cancer centers.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261116_43551",
+      "id": "wl_2026_reg_2026_20261116_30622",
       "event_year": 2026,
       "drug_name": "Wilserdly",
       "active_ingredient": "giredestrant",
@@ -7591,11 +7851,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "Strategic targeted oncology milestone tracking precision therapy paradigms in Egyptian cancer centers.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261113_22535",
+      "id": "wl_2026_reg_2026_20261113_74281",
       "event_year": 2026,
       "drug_name": "Klygefa",
       "active_ingredient": "gefurulimab-gaks",
@@ -7611,11 +7871,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261113_15403",
+      "id": "wl_2026_reg_2026_20261113_13535",
       "event_year": 2026,
       "drug_name": "Pimjetmi",
       "active_ingredient": "pimicotinib",
@@ -7631,11 +7891,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "Strategic targeted oncology milestone tracking precision therapy paradigms in Egyptian cancer centers.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261109_78946",
+      "id": "wl_2026_reg_2026_20261109_46384",
       "event_year": 2026,
       "drug_name": "Sunharbo",
       "active_ingredient": "asundexian",
@@ -7651,11 +7911,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261020_17126",
+      "id": "wl_2026_reg_2026_20261020_09713",
       "event_year": 2026,
       "drug_name": "Hibsago",
       "active_ingredient": "bepirovirsen&nbsp;",
@@ -7671,11 +7931,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "Prime intelligence for Zeta anti-infectives tracking resistant hospital pathogens and tender markets.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261015_18156",
+      "id": "wl_2026_reg_2026_20261015_96336",
       "event_year": 2026,
       "drug_name": "Neuzafy",
       "active_ingredient": "filgrastim",
@@ -7691,11 +7951,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by CuraTeQ Biologics (Malta) Limited monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261015_91714",
+      "id": "wl_2026_reg_2026_20261015_28685",
       "event_year": 2026,
       "drug_name": "Kizfizo",
       "active_ingredient": "temozolomide",
@@ -7711,11 +7971,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by ORPHELIA Pharma monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261015_27397",
+      "id": "wl_2026_reg_2026_20261015_52244",
       "event_year": 2026,
       "drug_name": "Yuviwel",
       "active_ingredient": "Navepegritide",
@@ -7731,11 +7991,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "Pediatric skeletal dysplasia innovation monitoring competitive expansion in Egyptian specialized pediatric centers.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261009_87715",
+      "id": "wl_2026_reg_2026_20261009_91736",
       "event_year": 2026,
       "drug_name": "Hovilpri",
       "active_ingredient": "pritelivir",
@@ -7751,11 +8011,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "Prime intelligence for Zeta anti-infectives tracking resistant hospital pathogens and tender markets.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20261002_38872",
+      "id": "wl_2026_reg_2026_20261002_98443",
       "event_year": 2026,
       "drug_name": "Gotenfia",
       "active_ingredient": "golimumab",
@@ -7771,11 +8031,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "Direct commercial benchmark for Zeta’s gastrointestinal franchise and market leadership in Egypt.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20260928_51467",
+      "id": "wl_2026_reg_2026_20260928_31858",
       "event_year": 2026,
       "drug_name": "Emcitate",
       "active_ingredient": "tiratricol",
@@ -7791,11 +8051,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20260925_57176",
+      "id": "wl_2026_reg_2026_20260925_55983",
       "event_year": 2026,
       "drug_name": "Atebrioz&nbsp;",
       "active_ingredient": "zilurgisertib",
@@ -7811,11 +8071,11 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     },
     {
-      "id": "wl_2026_reg_2026_20260925_93450",
+      "id": "wl_2026_reg_2026_20260925_17615",
       "event_year": 2026,
       "drug_name": "Juvmo",
       "active_ingredient": "tavapadon",
@@ -7831,47 +8091,7 @@ window.ZETA_REGULATORY_PIPELINE = {
       "readiness_score": 70,
       "readiness_bucket": "ADVANCED PIPELINE",
       "strategic_rationale": "2026 global regulatory milestone by Innovator Biopharma monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
-      "confidence": "HIGH"
-    },
-    {
-      "id": "wl_2026_reg_2026_20260923_69879",
-      "event_year": 2026,
-      "drug_name": "Lyrfigtu",
-      "active_ingredient": "lirafugratinib",
-      "originator_company": "Innovator Biopharma",
-      "therapeutic_area": "Oncology & Hematology",
-      "global_milestone": "APPROVED (2026-09-23)",
-      "global_stage_date": "2026-09-23",
-      "global_source": "FDA Official Novel Drug Approval (2026)",
-      "global_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-      "summary_line1": "Novel 2026 therapeutic molecule (lirafugratinib) indicated for To adults with previously treated unresectable, locally advanced or metastatic cholangiocarcinoma harboring a fibroblast growth factor receptor 2 gene fusion or other rearrangement.",
-      "summary_line2": "Strategic targeted oncology milestone tracking precision therapy paradigms in Egyptian cancer centers.",
-      "egypt_entry_status": "NOT CONFIRMED IN EGYPT — WATCHLIST 2026",
-      "readiness_score": 70,
-      "readiness_bucket": "ADVANCED PIPELINE",
-      "strategic_rationale": "Strategic targeted oncology milestone tracking precision therapy paradigms in Egyptian cancer centers.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
-      "confidence": "HIGH"
-    },
-    {
-      "id": "wl_2026_reg_2026_20260923_45082",
-      "event_year": 2026,
-      "drug_name": "Onswik",
-      "active_ingredient": "insulin efsitora alfa-gobe",
-      "originator_company": "Eli Lilly",
-      "therapeutic_area": "Diabetes & Metabolic Disease",
-      "global_milestone": "APPROVED (2026-09-23)",
-      "global_stage_date": "2026-09-23",
-      "global_source": "FDA Official Novel Drug Approval (2026)",
-      "global_source_url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-      "summary_line1": "Novel 2026 therapeutic molecule (insulin efsitora alfa-gobe) indicated for To improve glycemic control in adults with type 2 diabetes mellitus, as an adjunct to diet and exercise.",
-      "summary_line2": "2026 global regulatory milestone by Eli Lilly monitored for Egyptian commercial opportunities.",
-      "egypt_entry_status": "NOT CONFIRMED IN EGYPT — WATCHLIST 2026",
-      "readiness_score": 70,
-      "readiness_bucket": "ADVANCED PIPELINE",
-      "strategic_rationale": "2026 global regulatory milestone by Eli Lilly monitored for Egyptian commercial opportunities.",
-      "last_verified": "2026-11-23T10:48:59.974961+00:00",
+      "last_verified": "2026-11-30T18:46:35.306411+00:00",
       "confidence": "HIGH"
     }
   ]
