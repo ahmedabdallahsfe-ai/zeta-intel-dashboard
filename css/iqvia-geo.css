@@ -248,3 +248,9 @@ body.tmi-mode #ask-panel-slot:empty{display:none}
 .igeo #ig-pTbl thead tr.chr th.hc{background:color-mix(in srgb,var(--hc,var(--g-cmp)) 15%,var(--surface));border-top-color:var(--hc,var(--g-cmp));color:var(--fg)}
 .igeo #ig-pTbl thead tr.chr th[data-ps]:hover{filter:brightness(.94)}
 [data-theme="dark"] .igeo #ig-pTbl thead tr.chr th[data-ps]:hover{filter:brightness(1.18)}
+
+/* 2026-11-23 (Ahmed: "fix this header"): both header rows pinned while scrolling down; band labels left-aligned
+   and kept in view while scrolling sideways (sticky span inside each band). */
+.igeo #ig-pTbl thead tr.ghr th.gh{position:sticky;top:0;z-index:3;text-align:left;white-space:nowrap;height:30px;box-sizing:border-box}
+.igeo #ig-pTbl thead tr.ghr th.gh .ghl{position:sticky;left:10px;display:inline-block;padding:0 4px}
+.igeo #ig-pTbl thead tr.chr th{position:sticky;top:var(--ghH,30px);z-index:2;border-bottom:2px solid var(--border-strong)}
