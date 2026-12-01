@@ -373,6 +373,28 @@
       "prods": null,
       "role": "Line Manager"
     },
+    "mark.emad@zeta-pharma.com": {
+      "bu": [
+        "GIT"
+      ],
+      "dm1s": [
+        "ESOMEPRAZOLE SACHET 20-40MG",
+        "PPI _ORAL_SOLID FORM",
+        "PRUCALOPRIDE_MKT",
+        "BISMUTH ANTIULCERANTS",
+        "P-CAB_MKT",
+        "PPI_SOD BICARB"
+      ],
+      "hash": "79d06c011b4735d70f26dbd27b29596bcec903235cf936c15d482e6fadcc5ad8",
+      "lines": [
+        "GIT-I",
+        "GIT-II",
+        "GIT-III"
+      ],
+      "name": "Mark Emad",
+      "prods": null,
+      "role": "Brand Manager"
+    },
     "mennatallah.saad@zeta-pharma.com": {
       "bu": [
         "Cluster"

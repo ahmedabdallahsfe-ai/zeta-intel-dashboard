@@ -247,6 +247,18 @@
       ],
       "role": "Line Manager"
     },
+    "mark.emad@zeta-pharma.com": {
+      "bu": [
+        "GIT"
+      ],
+      "canExport": true,
+      "lines": [
+        "GIT-I",
+        "GIT-II",
+        "GIT-III"
+      ],
+      "role": "Brand Manager"
+    },
     "mennatallah.saad@zeta-pharma.com": {
       "bu": [
         "Cluster"
