@@ -1,57 +1,57 @@
 window.ZETA_NEWS_FEED = {
   "meta": {
-    "generatedAt": "2026-11-30T18:46:21.283102+00:00",
-    "syncLabel": "2026-11-30 18:46 UTC",
-    "totalArticles": 77,
+    "generatedAt": "2026-12-02T11:47:57.205745+00:00",
+    "syncLabel": "2026-12-02 11:47 UTC",
+    "totalArticles": 74,
     "criticalCount": 0,
-    "highImpactCount": 1,
-    "breakingCount": 1,
+    "highImpactCount": 2,
+    "breakingCount": 2,
     "buDistribution": {
-      "DIAB": 21,
-      "GIT": 12,
-      "Cluster": 19,
-      "CHC": 6,
-      "Corporate": 26
+      "DIAB": 19,
+      "GIT": 15,
+      "Cluster": 17,
+      "CHC": 5,
+      "Corporate": 25
     },
     "impactDistribution": {
       "CRITICAL": 0,
-      "HIGH": 1,
-      "MEDIUM": 50,
+      "HIGH": 2,
+      "MEDIUM": 46,
       "LOW": 26
     },
     "geoDistribution": {
-      "Egypt": 1,
+      "Egypt": 2,
       "MENA": 1,
-      "Global": 75
+      "Global": 71
     },
     "taDistribution": {
       "Women's Health": 7,
+      "Gastroenterology": 6,
       "Regulatory & Egypt Healthcare": 1,
-      "Neuroscience & Pain": 2,
-      "Obesity & Incretin Therapies": 14,
+      "Neuroscience & Pain": 3,
+      "Obesity & Incretin Therapies": 12,
       "Diabetes & Metabolic Disease": 6,
-      "Cardio-Renal-Metabolic": 4,
-      "Gastroenterology": 5,
-      "Dermatology": 4,
-      "Competitor & Market Moves": 3,
-      "CHC / Consumer Health": 5,
-      "General Strategic Intelligence": 21,
+      "Cardio-Renal-Metabolic": 2,
+      "Dermatology": 5,
+      "Competitor & Market Moves": 2,
+      "CHC / Consumer Health": 4,
       "Pediatrics": 3,
-      "Emerging Technologies & Pipeline": 2
+      "General Strategic Intelligence": 20,
+      "Emerging Technologies & Pipeline": 3
     },
     "typeDistribution": {
       "New Launch": 3,
       "Clinical Trial": 25,
       "Clinical Result": 26,
-      "Market Access": 24,
-      "Safety": 20,
-      "Guideline": 1,
-      "M&A": 3,
+      "Guideline": 2,
+      "Market Access": 26,
+      "Safety": 17,
+      "M&A": 1,
       "Regulatory": 1,
       "Patent": 1
     },
-    "competitorIntelCount": 5,
-    "obesityIncretinCount": 14,
+    "competitorIntelCount": 2,
+    "obesityIncretinCount": 12,
     "liveFeedMaxAgeDays": 180,
     "dateRangeOldest": "2026-07-31T11:31:21+00:00",
     "dateRangeNewest": "2027-04-01T00:00:00+00:00",
@@ -82,8 +82,8 @@ window.ZETA_NEWS_FEED = {
         "name": "BioPharma Dive",
         "status": "PASS",
         "articlesReturned": 10,
-        "newestDate": "2026-11-30T17:22:00+00:00",
-        "oldestDate": "2026-11-23T14:53:55+00:00",
+        "newestDate": "2026-12-01T23:15:00+00:00",
+        "oldestDate": "2026-11-25T16:24:00+00:00",
         "errorType": null
       },
       {
@@ -127,7 +127,7 @@ window.ZETA_NEWS_FEED = {
         "name": "FDA Drug Enforcement (openFDA)",
         "status": "PASS",
         "articlesReturned": 50,
-        "newestDate": "2026-11-18T00:00:00+00:00",
+        "newestDate": "2026-11-25T00:00:00+00:00",
         "oldestDate": "2026-11-11T00:00:00+00:00",
         "errorType": null
       },
@@ -164,7 +164,7 @@ window.ZETA_NEWS_FEED = {
         "status": "PASS",
         "articlesReturned": 6,
         "newestDate": "2027-04-01T00:00:00+00:00",
-        "oldestDate": "2026-11-11T00:00:00+00:00",
+        "oldestDate": "2026-11-30T00:00:00+00:00",
         "errorType": null
       },
       {
@@ -207,7 +207,7 @@ window.ZETA_NEWS_FEED = {
     "removedByRecency": 1835,
     "removedByDuplicate": 60,
     "removedBySourceCap": 16,
-    "removedUntargetedSafety": 30,
+    "removedUntargetedSafety": 33,
     "archiveCount": 500
   },
   "articles": [
@@ -217,7 +217,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-10-20T15:57:36+00:00",
-      "age_days": 41,
+      "age_days": 42,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women",
       "summary": "Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.",
       "primary_therapeutic_area": "Women's Health",
@@ -252,12 +252,55 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "New market entrant in Women's Health; assess differentiation and share-of-voice impact."
     },
     {
+      "id": "zeta_intel_20261130_a11686e9",
+      "title": "Consensus Recommendations for the Management of Helicobacter pylori in Egypt: A 2026 Report",
+      "source": "Dig Dis (PubMed)",
+      "source_id": "pubmed_dynamic",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "age_days": 2,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117759/",
+      "summary": "Peer-reviewed clinical trial / study published in Dig Dis evaluating gastroenterology & p-cab efficacy, therapeutic protocols, and patient outcomes.",
+      "primary_therapeutic_area": "Gastroenterology",
+      "secondary_therapeutic_areas": [],
+      "business_units": [
+        "GIT"
+      ],
+      "molecules": [],
+      "mechanisms": [
+        "P-CAB"
+      ],
+      "companies": [],
+      "brands": [],
+      "geography": "Egypt",
+      "intelligence_types": [
+        "Clinical Trial",
+        "Clinical Result",
+        "Guideline"
+      ],
+      "tags": [
+        "Clinical Result",
+        "Clinical Trial",
+        "Egypt",
+        "Gastroenterology",
+        "Guideline"
+      ],
+      "opportunity_type": null,
+      "opportunity_sublabel": null,
+      "importance": 4,
+      "relevance": 75,
+      "impact": "HIGH",
+      "breaking": true,
+      "is_live": true,
+      "is_academic_noise": false,
+      "why_it_matters": "Acid suppression and GI outcome update; impacts Nexicure and Vonseca market share strategies."
+    },
+    {
       "id": "zeta_intel_20261101_9748cdf1",
       "title": "Usability and satisfaction of electronic medical records Interface and its relationship with work design among healthcare professionals at universal health insurance settings in Port Said, Egypt",
       "source": "Health Policy Open (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2026-11-01T00:00:00+00:00",
-      "age_days": 29,
+      "age_days": 31,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42872054/",
       "summary": "Peer-reviewed clinical trial / study published in Health Policy Open evaluating egyptian healthcare & pharma efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Regulatory & Egypt Healthcare",
@@ -301,7 +344,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-10-22T16:58:19+00:00",
-      "age_days": 39,
+      "age_days": 40,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development",
       "summary": "FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.",
       "primary_therapeutic_area": "Neuroscience & Pain",
@@ -338,7 +381,7 @@ window.ZETA_NEWS_FEED = {
       "source": "J Affect Disord (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2027-02-01T00:00:00+00:00",
-      "age_days": -63,
+      "age_days": -61,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43000069/",
       "summary": "Peer-reviewed clinical trial / study published in J Affect Disord evaluating obesity & incretin therapies efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -385,7 +428,7 @@ window.ZETA_NEWS_FEED = {
       "source": "Eur J Pharmacol (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2027-01-10T00:00:00+00:00",
-      "age_days": -41,
+      "age_days": -39,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43003330/",
       "summary": "Peer-reviewed clinical trial / study published in Eur J Pharmacol evaluating diabetes & sglt2/dpp4 efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Diabetes & Metabolic Disease",
@@ -432,7 +475,7 @@ window.ZETA_NEWS_FEED = {
       "source": "JCEM Case Rep (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2027-01-01T00:00:00+00:00",
-      "age_days": -32,
+      "age_days": -30,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43065687/",
       "summary": "Peer-reviewed clinical trial / study published in JCEM Case Rep evaluating obesity & incretin therapies efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -479,7 +522,7 @@ window.ZETA_NEWS_FEED = {
       "source": "JCEM Case Rep (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2027-01-01T00:00:00+00:00",
-      "age_days": -32,
+      "age_days": -30,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43048071/",
       "summary": "Peer-reviewed clinical trial / study published in JCEM Case Rep evaluating obesity & incretin therapies efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -526,7 +569,7 @@ window.ZETA_NEWS_FEED = {
       "source": "Clin Exp Hypertens (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2026-12-31T00:00:00+00:00",
-      "age_days": -31,
+      "age_days": -29,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42826222/",
       "summary": "Peer-reviewed clinical trial / study published in Clin Exp Hypertens evaluating diabetes & sglt2/dpp4 efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Diabetes & Metabolic Disease",
@@ -568,24 +611,25 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "Antidiabetic therapy update involving Dapagliflozin; evaluate positioning versus standard of care."
     },
     {
-      "id": "zeta_intel_20261201_fcf608a4",
-      "title": "A novel electronic health record-based framework for value-based analysis of health interventions: a case use on dapagliflozin in patients with heart failure using the COHERENT model",
-      "source": "Eur Heart J Digit Health (PubMed)",
+      "id": "zeta_intel_20261202_b1c6ffe3",
+      "title": "Effects of dapagliflozin versus metformin on fibroscan-derived steatosis, liver stiffness, and metabolic parameters in MASLD: A single-centre open-label randomized controlled trial",
+      "source": "Naunyn Schmiedebergs Arch Pharmacol (PubMed)",
       "source_id": "pubmed_dynamic",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "age_days": -1,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43081120/",
-      "summary": "Peer-reviewed clinical trial / study published in Eur Heart J Digit Health evaluating diabetes & sglt2/dpp4 efficacy, therapeutic protocols, and patient outcomes.",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "age_days": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120116/",
+      "summary": "Peer-reviewed clinical trial / study published in Naunyn Schmiedebergs Arch Pharmacol evaluating diabetes & sglt2/dpp4 efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Diabetes & Metabolic Disease",
       "secondary_therapeutic_areas": [
-        "Cardio-Renal-Metabolic"
+        "Cardio-Renal-Metabolic",
+        "Gastroenterology"
       ],
       "business_units": [
-        "Cluster",
         "DIAB"
       ],
       "molecules": [
-        "Dapagliflozin"
+        "Dapagliflozin",
+        "Metformin"
       ],
       "mechanisms": [
         "SGLT2"
@@ -602,7 +646,8 @@ window.ZETA_NEWS_FEED = {
         "Clinical Trial",
         "Dapagliflozin",
         "Diabetes & Metabolic Disease",
-        "Global"
+        "Global",
+        "Metformin"
       ],
       "opportunity_type": "Competitive Encroachment",
       "opportunity_sublabel": "Direct Class Threat",
@@ -615,24 +660,70 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "Antidiabetic therapy update involving Dapagliflozin; evaluate positioning versus standard of care."
     },
     {
-      "id": "zeta_intel_20261201_b2654311",
-      "title": "Clinical outcomes of sacubitril/valsartan in patients with mildly reduced or preserved ejection fraction and acute heart failure: a multi-institutional study",
-      "source": "Ann Med (PubMed)",
+      "id": "zeta_intel_20261201_01b64106",
+      "title": "Empagliflozin preserves cardiac systolic function in dystrophic rats: functional and myocardial omics analyses",
+      "source": "Am J Physiol Heart Circ Physiol (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2026-12-01T00:00:00+00:00",
-      "age_days": -1,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42860551/",
-      "summary": "Peer-reviewed clinical trial / study published in Ann Med evaluating cardio-renal-metabolic efficacy, therapeutic protocols, and patient outcomes.",
+      "age_days": 1,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118412/",
+      "summary": "Peer-reviewed clinical trial / study published in Am J Physiol Heart Circ Physiol evaluating diabetes & sglt2/dpp4 efficacy, therapeutic protocols, and patient outcomes.",
+      "primary_therapeutic_area": "Diabetes & Metabolic Disease",
+      "secondary_therapeutic_areas": [
+        "Cardio-Renal-Metabolic"
+      ],
+      "business_units": [
+        "DIAB"
+      ],
+      "molecules": [
+        "Empagliflozin"
+      ],
+      "mechanisms": [
+        "SGLT2"
+      ],
+      "companies": [],
+      "brands": [],
+      "geography": "Global",
+      "intelligence_types": [
+        "Clinical Trial",
+        "Clinical Result"
+      ],
+      "tags": [
+        "Clinical Result",
+        "Clinical Trial",
+        "Diabetes & Metabolic Disease",
+        "Empagliflozin",
+        "Global"
+      ],
+      "opportunity_type": "Portfolio Defense",
+      "opportunity_sublabel": null,
+      "importance": 3,
+      "relevance": 65,
+      "impact": "MEDIUM",
+      "breaking": false,
+      "is_live": true,
+      "is_academic_noise": false,
+      "why_it_matters": "Antidiabetic therapy update involving Empagliflozin; evaluate positioning versus standard of care."
+    },
+    {
+      "id": "zeta_intel_20261201_6edc0851",
+      "title": "Comparative effectiveness and safety of finerenone versus spironolactone in non-diabetic chronic kidney disease: a multinational real-world cohort study",
+      "source": "Ren Fail (PubMed)",
+      "source_id": "pubmed_dynamic",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "age_days": 1,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120945/",
+      "summary": "Peer-reviewed clinical trial / study published in Ren Fail evaluating cardio-renal-metabolic efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Cardio-Renal-Metabolic",
       "secondary_therapeutic_areas": [],
       "business_units": [
         "Cluster"
       ],
       "molecules": [
-        "Sacubitril/valsartan"
+        "Finerenone"
       ],
       "mechanisms": [
-        "Neprilysin inhibition + ARB"
+        "Mineralocorticoid receptor antagonism"
       ],
       "companies": [],
       "brands": [],
@@ -645,8 +736,8 @@ window.ZETA_NEWS_FEED = {
         "Cardio-Renal-Metabolic",
         "Clinical Result",
         "Clinical Trial",
-        "Global",
-        "Sacubitril/valsartan"
+        "Finerenone",
+        "Global"
       ],
       "opportunity_type": "Competitive Encroachment",
       "opportunity_sublabel": "Adjacent Mechanism",
@@ -664,7 +755,7 @@ window.ZETA_NEWS_FEED = {
       "source": "Ann Med (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2026-12-01T00:00:00+00:00",
-      "age_days": -1,
+      "age_days": 1,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42572417/",
       "summary": "Peer-reviewed clinical trial / study published in Ann Med evaluating gastroenterology & p-cab efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Gastroenterology",
@@ -709,7 +800,7 @@ window.ZETA_NEWS_FEED = {
       "source": "Rapid Commun Mass Spectrom (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2026-11-30T00:00:00+00:00",
-      "age_days": 0,
+      "age_days": 2,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42676249/",
       "summary": "Peer-reviewed clinical trial / study published in Rapid Commun Mass Spectrom evaluating gastroenterology & p-cab efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Gastroenterology",
@@ -749,54 +840,12 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "Acid suppression and GI outcome update; impacts Nexicure and Vonseca market share strategies."
     },
     {
-      "id": "zeta_intel_20261123_4b8a5771",
-      "title": "Kymera eczema pill meets goals in mid-stage trial",
-      "source": "BioPharma Dive",
-      "source_id": "biopharma_dive",
-      "published_at": "2026-11-23T14:53:55+00:00",
-      "age_days": 7,
-      "url": "https://www.biopharmadive.com/news/kymera-eczema-pill-phase2-data-protein-degrader-dupixent-ebglyss/875462/",
-      "summary": "The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent.",
-      "primary_therapeutic_area": "Dermatology",
-      "secondary_therapeutic_areas": [
-        "Competitor & Market Moves"
-      ],
-      "business_units": [
-        "GIT"
-      ],
-      "molecules": [],
-      "mechanisms": [],
-      "companies": [
-        "Sanofi"
-      ],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "Clinical Result"
-      ],
-      "tags": [
-        "Clinical Result",
-        "Dermatology",
-        "Global",
-        "Sanofi"
-      ],
-      "opportunity_type": null,
-      "opportunity_sublabel": null,
-      "importance": 3,
-      "relevance": 65,
-      "impact": "MEDIUM",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "External strategic intelligence relevant to GIT commercial planning and territory execution."
-    },
-    {
       "id": "zeta_intel_20261118_9aca4af0",
       "title": "Drug Recall (Class I): UMARY Acido Hialuronico, also known as: \"New Hyaluronic Acid 850mg Sealed 30 Caps\", Suplemento Alimenticio, Contenido Neto: 30 capletas de 850 mg. — IBeautiStore.com",
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-18T00:00:00+00:00",
-      "age_days": 12,
+      "age_days": 14,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0189-2027",
       "summary": "Marketed without approved NDA/ANDA- FDA laboratory analysis found product to be tainted with undeclared ingredients: Dexamethasone, Diclofenac and Omeprazole.",
       "primary_therapeutic_area": "Gastroenterology",
@@ -836,7 +885,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
+      "age_days": 21,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0152-2027",
       "summary": "Lack of Processing Controls",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -878,7 +927,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
+      "age_days": 21,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0140-2027",
       "summary": "Lack of Processing Controls",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -922,7 +971,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
+      "age_days": 21,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0154-2027",
       "summary": "Lack of Processing Controls",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -964,7 +1013,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
+      "age_days": 21,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0147-2027",
       "summary": "Lack of Processing Controls",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -1006,7 +1055,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
+      "age_days": 21,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0151-2027",
       "summary": "Lack of Processing Controls",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -1048,7 +1097,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
+      "age_days": 21,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0150-2027",
       "summary": "Lack of Processing Controls",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -1085,98 +1134,12 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "Drug safety/recall signal involving Tirzepatide; assess exposure for comparable products in the DIAB portfolio."
     },
     {
-      "id": "zeta_intel_20261111_70b62f47",
-      "title": "Drug Recall (Class II): TIRZEPATIDE/B6 (MDV) 25MG/10MG/ML **8ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas — Victory Medical Center Pharmacy",
-      "source": "FDA Drug Enforcement (openFDA)",
-      "source_id": "fda_drug_enforcement",
-      "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0148-2027",
-      "summary": "Lack of Processing Controls",
-      "primary_therapeutic_area": "Obesity & Incretin Therapies",
-      "secondary_therapeutic_areas": [],
-      "business_units": [
-        "DIAB"
-      ],
-      "molecules": [
-        "Tirzepatide"
-      ],
-      "mechanisms": [
-        "GLP-1/GIP"
-      ],
-      "companies": [],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "Safety"
-      ],
-      "tags": [
-        "Global",
-        "Obesity & Incretin Therapies",
-        "Safety",
-        "Tirzepatide"
-      ],
-      "opportunity_type": "Whitespace Opportunity",
-      "opportunity_sublabel": "Supply / Recall Signal",
-      "importance": 3,
-      "relevance": 62,
-      "impact": "MEDIUM",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "Drug safety/recall signal involving Tirzepatide; assess exposure for comparable products in the DIAB portfolio."
-    },
-    {
-      "id": "zeta_intel_20261111_11ad6f31",
-      "title": "Drug Recall (Class II): SEMAGLUTIDE/L-CARNITINE 5/50MG/ML (3ML MDV), VMC, Victory Medical Center Pharmacy, Austin, Texas — Victory Medical Center Pharmacy",
-      "source": "FDA Drug Enforcement (openFDA)",
-      "source_id": "fda_drug_enforcement",
-      "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0141-2027",
-      "summary": "Lack of Processing Controls",
-      "primary_therapeutic_area": "Obesity & Incretin Therapies",
-      "secondary_therapeutic_areas": [
-        "Cardio-Renal-Metabolic"
-      ],
-      "business_units": [
-        "DIAB"
-      ],
-      "molecules": [
-        "Semaglutide"
-      ],
-      "mechanisms": [
-        "GLP-1"
-      ],
-      "companies": [],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "Safety"
-      ],
-      "tags": [
-        "Global",
-        "Obesity & Incretin Therapies",
-        "Safety",
-        "Semaglutide"
-      ],
-      "opportunity_type": "Whitespace Opportunity",
-      "opportunity_sublabel": "Supply / Recall Signal",
-      "importance": 3,
-      "relevance": 62,
-      "impact": "MEDIUM",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "Drug safety/recall signal involving Semaglutide; assess exposure for comparable products in the DIAB portfolio."
-    },
-    {
       "id": "zeta_intel_20261201_f499df4a",
       "title": "Once-Daily Modified-Release Pregabalin in Peripheral Neuropathic Pain: A Relevant Addition to Future Consensus Updates",
       "source": "CNS Neurosci Ther (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2026-12-01T00:00:00+00:00",
-      "age_days": -1,
+      "age_days": 1,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43104710/",
       "summary": "Peer-reviewed clinical trial / study published in CNS Neurosci Ther evaluating neuroscience & pain efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Neuroscience & Pain",
@@ -1217,12 +1180,148 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "Neuropathic pain insight relevant to peripheral neuropathy management and prescription volume."
     },
     {
+      "id": "zeta_intel_20261201_32dbde31",
+      "title": "Dupilumab Treatment Restores Epithelial Barrier in Nonlesional and Lesional Skin in Children With Atopic Dermatitis",
+      "source": "Pediatrics (PubMed)",
+      "source_id": "pubmed_dynamic",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "age_days": 1,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113088/",
+      "summary": "Peer-reviewed clinical trial / study published in Pediatrics evaluating dermatology & biologics efficacy, therapeutic protocols, and patient outcomes.",
+      "primary_therapeutic_area": "Dermatology",
+      "secondary_therapeutic_areas": [
+        "Pediatrics",
+        "Emerging Technologies & Pipeline"
+      ],
+      "business_units": [
+        "GIT"
+      ],
+      "molecules": [
+        "Dupilumab"
+      ],
+      "mechanisms": [],
+      "companies": [],
+      "brands": [],
+      "geography": "Global",
+      "intelligence_types": [
+        "Clinical Trial",
+        "Clinical Result"
+      ],
+      "tags": [
+        "Clinical Result",
+        "Clinical Trial",
+        "Dermatology",
+        "Dupilumab",
+        "Global"
+      ],
+      "opportunity_type": null,
+      "opportunity_sublabel": null,
+      "importance": 3,
+      "relevance": 61,
+      "impact": "MEDIUM",
+      "breaking": false,
+      "is_live": true,
+      "is_academic_noise": false,
+      "why_it_matters": "External strategic intelligence relevant to GIT commercial planning and territory execution."
+    },
+    {
+      "id": "zeta_intel_20261201_ca81d19d",
+      "title": "Evaluating Outcomes of Live-Attenuated Vaccine Administration in Pediatric Patients on Dupilumab for Atopic Dermatitis",
+      "source": "Pediatrics (PubMed)",
+      "source_id": "pubmed_dynamic",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "age_days": 1,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113048/",
+      "summary": "Peer-reviewed clinical trial / study published in Pediatrics evaluating dermatology & biologics efficacy, therapeutic protocols, and patient outcomes.",
+      "primary_therapeutic_area": "Dermatology",
+      "secondary_therapeutic_areas": [
+        "Pediatrics",
+        "Emerging Technologies & Pipeline"
+      ],
+      "business_units": [
+        "Cluster",
+        "GIT"
+      ],
+      "molecules": [
+        "Dupilumab"
+      ],
+      "mechanisms": [],
+      "companies": [],
+      "brands": [],
+      "geography": "Global",
+      "intelligence_types": [
+        "Clinical Trial",
+        "Clinical Result"
+      ],
+      "tags": [
+        "Clinical Result",
+        "Clinical Trial",
+        "Dermatology",
+        "Dupilumab",
+        "Global"
+      ],
+      "opportunity_type": null,
+      "opportunity_sublabel": null,
+      "importance": 3,
+      "relevance": 61,
+      "impact": "MEDIUM",
+      "breaking": false,
+      "is_live": true,
+      "is_academic_noise": false,
+      "why_it_matters": "External strategic intelligence relevant to Cluster/GIT commercial planning and territory execution."
+    },
+    {
+      "id": "zeta_intel_20261201_273612fa",
+      "title": "Dupilumab Treatment for Atopic Dermatitis is Associated With Decreased Risk of Otitis Media and Related Surgical Procedures: A Retrospective Cohort Study",
+      "source": "Pediatrics (PubMed)",
+      "source_id": "pubmed_dynamic",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "age_days": 1,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113036/",
+      "summary": "Peer-reviewed clinical trial / study published in Pediatrics evaluating dermatology & biologics efficacy, therapeutic protocols, and patient outcomes.",
+      "primary_therapeutic_area": "Dermatology",
+      "secondary_therapeutic_areas": [
+        "Pediatrics",
+        "Emerging Technologies & Pipeline"
+      ],
+      "business_units": [
+        "GIT"
+      ],
+      "molecules": [
+        "Dupilumab"
+      ],
+      "mechanisms": [],
+      "companies": [],
+      "brands": [],
+      "geography": "Global",
+      "intelligence_types": [
+        "Clinical Trial",
+        "Clinical Result"
+      ],
+      "tags": [
+        "Clinical Result",
+        "Clinical Trial",
+        "Dermatology",
+        "Dupilumab",
+        "Global"
+      ],
+      "opportunity_type": null,
+      "opportunity_sublabel": null,
+      "importance": 3,
+      "relevance": 61,
+      "impact": "MEDIUM",
+      "breaking": false,
+      "is_live": true,
+      "is_academic_noise": false,
+      "why_it_matters": "External strategic intelligence relevant to GIT commercial planning and territory execution."
+    },
+    {
       "id": "zeta_intel_20261201_a261806a",
       "title": "Granular parakeratosis mimicking an atopic dermatitis flare during effective dupilumab therapy",
       "source": "JAAD Case Rep (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2026-12-01T00:00:00+00:00",
-      "age_days": -1,
+      "age_days": 1,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105370/",
       "summary": "Peer-reviewed clinical trial / study published in JAAD Case Rep evaluating dermatology & biologics efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Dermatology",
@@ -1261,100 +1360,12 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "External strategic intelligence relevant to GIT commercial planning and territory execution."
     },
     {
-      "id": "zeta_intel_20261201_52511597",
-      "title": "Biopsy-confirmed leukocytoclastic vasculitis following insurance-mandated switch from dupilumab to lebrikizumab in a patient with severe atopic dermatitis",
-      "source": "JAAD Case Rep (PubMed)",
-      "source_id": "pubmed_dynamic",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "age_days": -1,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43068255/",
-      "summary": "Peer-reviewed clinical trial / study published in JAAD Case Rep evaluating dermatology & biologics efficacy, therapeutic protocols, and patient outcomes.",
-      "primary_therapeutic_area": "Dermatology",
-      "secondary_therapeutic_areas": [
-        "Emerging Technologies & Pipeline"
-      ],
-      "business_units": [
-        "GIT"
-      ],
-      "molecules": [
-        "Dupilumab"
-      ],
-      "mechanisms": [],
-      "companies": [],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "Clinical Trial",
-        "Clinical Result"
-      ],
-      "tags": [
-        "Clinical Result",
-        "Clinical Trial",
-        "Dermatology",
-        "Dupilumab",
-        "Global"
-      ],
-      "opportunity_type": null,
-      "opportunity_sublabel": null,
-      "importance": 3,
-      "relevance": 61,
-      "impact": "MEDIUM",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "External strategic intelligence relevant to GIT commercial planning and territory execution."
-    },
-    {
-      "id": "zeta_intel_20261201_fc8f5230",
-      "title": "Adjunctive Panthenol-Enriched Balm during Oral Isotretinoin: Hydration and Barrier Outcomes",
-      "source": "Dermatol Ther (Heidelb) (PubMed)",
-      "source_id": "pubmed_dynamic",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "age_days": -1,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43021012/",
-      "summary": "Peer-reviewed clinical trial / study published in Dermatol Ther (Heidelb) evaluating dermatology & biologics efficacy, therapeutic protocols, and patient outcomes.",
-      "primary_therapeutic_area": "Dermatology",
-      "secondary_therapeutic_areas": [
-        "Emerging Technologies & Pipeline"
-      ],
-      "business_units": [
-        "GIT"
-      ],
-      "molecules": [
-        "Isotretinoin"
-      ],
-      "mechanisms": [],
-      "companies": [],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "Clinical Trial",
-        "Clinical Result"
-      ],
-      "tags": [
-        "Clinical Result",
-        "Clinical Trial",
-        "Dermatology",
-        "Global",
-        "Isotretinoin"
-      ],
-      "opportunity_type": null,
-      "opportunity_sublabel": null,
-      "importance": 3,
-      "relevance": 61,
-      "impact": "MEDIUM",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "External strategic intelligence relevant to GIT commercial planning and territory execution."
-    },
-    {
       "id": "zeta_intel_20261130_ca7ba00b",
       "title": "Novartis pill posts mixed results against tough-to-treat skin disease",
       "source": "BioPharma Dive",
       "source_id": "biopharma_dive",
       "published_at": "2026-11-30T17:05:00+00:00",
-      "age_days": 0,
+      "age_days": 1,
       "url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
       "summary": "The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales.",
       "primary_therapeutic_area": "Competitor & Market Moves",
@@ -1396,7 +1407,7 @@ window.ZETA_NEWS_FEED = {
       "source": "BioPharma Dive",
       "source_id": "biopharma_dive",
       "published_at": "2026-11-30T15:40:00+00:00",
-      "age_days": 0,
+      "age_days": 1,
       "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
       "summary": "Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&J buyout paid dividends.",
       "primary_therapeutic_area": "Competitor & Market Moves",
@@ -1436,7 +1447,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
+      "age_days": 21,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0171-2027",
       "summary": "Lack of Assurance of Sterility:complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.",
       "primary_therapeutic_area": "CHC / Consumer Health",
@@ -1476,7 +1487,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
+      "age_days": 21,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0170-2027",
       "summary": "Lack of Assurance of Sterility:complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.",
       "primary_therapeutic_area": "CHC / Consumer Health",
@@ -1516,7 +1527,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
+      "age_days": 21,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0155-2027",
       "summary": "Lack of Processing Controls",
       "primary_therapeutic_area": "CHC / Consumer Health",
@@ -1556,7 +1567,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
+      "age_days": 21,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0167-2027",
       "summary": "Lack of Assurance of Sterility:complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.",
       "primary_therapeutic_area": "CHC / Consumer Health",
@@ -1591,94 +1602,12 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "Drug safety/recall signal involving Magnesium; assess exposure for comparable products in the CHC portfolio."
     },
     {
-      "id": "zeta_intel_20261111_0b6b1718",
-      "title": "Drug Recall (Class II): DELFLEX Peritoneal Dialysis Solution with 1.5% Dextrose, Low Magnesium/ Low Calcium and Attached stay safe Exchange Set, 2,500 mL Single dose bag, Sterile and Non-Pyrogenic, Rx only, CAT. NO. 054-",
-      "source": "FDA Drug Enforcement (openFDA)",
-      "source_id": "fda_drug_enforcement",
-      "published_at": "2026-11-11T00:00:00+00:00",
-      "age_days": 19,
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0169-2027",
-      "summary": "Lack of Assurance of Sterility:complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.",
-      "primary_therapeutic_area": "CHC / Consumer Health",
-      "secondary_therapeutic_areas": [],
-      "business_units": [
-        "CHC"
-      ],
-      "molecules": [
-        "Magnesium"
-      ],
-      "mechanisms": [],
-      "companies": [],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "Safety"
-      ],
-      "tags": [
-        "CHC / Consumer Health",
-        "Global",
-        "Magnesium",
-        "Safety"
-      ],
-      "opportunity_type": null,
-      "opportunity_sublabel": null,
-      "importance": 3,
-      "relevance": 58,
-      "impact": "MEDIUM",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "Drug safety/recall signal involving Magnesium; assess exposure for comparable products in the CHC portfolio."
-    },
-    {
-      "id": "zeta_intel_20261124_fd6d1ed9",
-      "title": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition",
-      "source": "BioPharma Dive",
-      "source_id": "biopharma_dive",
-      "published_at": "2026-11-24T13:50:59+00:00",
-      "age_days": 6,
-      "url": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
-      "summary": "Pointing to Insmed’s pipeline and two commercial drugs, Sanofi said the deal will be “transformative” as well as complementary to its immunology and rare disease products.",
-      "primary_therapeutic_area": "Competitor & Market Moves",
-      "secondary_therapeutic_areas": [
-        "Emerging Technologies & Pipeline"
-      ],
-      "business_units": [
-        "Corporate"
-      ],
-      "molecules": [],
-      "mechanisms": [],
-      "companies": [
-        "Sanofi"
-      ],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "M&A"
-      ],
-      "tags": [
-        "Competitor & Market Moves",
-        "Global",
-        "M&A",
-        "Sanofi"
-      ],
-      "opportunity_type": null,
-      "opportunity_sublabel": null,
-      "importance": 3,
-      "relevance": 57,
-      "impact": "MEDIUM",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "External strategic intelligence relevant to Corporate commercial planning and territory execution."
-    },
-    {
       "id": "zeta_intel_20270401_285a2ac9",
       "title": "Reconsidering the Mechanism of Proton Pump Inhibitor-Associated Fundic Gland Polyps: Absence of Re-enlargement during Potassium-Competitive Acid Blocker Therapy",
       "source": "DEN Open (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2027-04-01T00:00:00+00:00",
-      "age_days": -122,
+      "age_days": -120,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42968916/",
       "summary": "Peer-reviewed clinical trial / study published in DEN Open evaluating gastroenterology & p-cab efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Gastroenterology",
@@ -1719,7 +1648,7 @@ window.ZETA_NEWS_FEED = {
       "source": "Neurol Clin (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2027-02-01T00:00:00+00:00",
-      "age_days": -63,
+      "age_days": -61,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43045435/",
       "summary": "Peer-reviewed clinical trial / study published in Neurol Clin evaluating obesity & incretin therapies efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -1760,7 +1689,7 @@ window.ZETA_NEWS_FEED = {
       "source": "Cardiol Clin (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2027-02-01T00:00:00+00:00",
-      "age_days": -63,
+      "age_days": -61,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43039637/",
       "summary": "Peer-reviewed clinical trial / study published in Cardiol Clin evaluating cardio-renal-metabolic efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Cardio-Renal-Metabolic",
@@ -1799,7 +1728,7 @@ window.ZETA_NEWS_FEED = {
       "source": "Eur J Pharmacol (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2027-01-10T00:00:00+00:00",
-      "age_days": -41,
+      "age_days": -39,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43057441/",
       "summary": "Peer-reviewed clinical trial / study published in Eur J Pharmacol evaluating diabetes & sglt2/dpp4 efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Diabetes & Metabolic Disease",
@@ -1838,7 +1767,7 @@ window.ZETA_NEWS_FEED = {
       "source": "Diabetol Int (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2027-01-01T00:00:00+00:00",
-      "age_days": -32,
+      "age_days": -30,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43011228/",
       "summary": "Peer-reviewed clinical trial / study published in Diabetol Int evaluating obesity & incretin therapies efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -1882,7 +1811,7 @@ window.ZETA_NEWS_FEED = {
       "source": "Int J Cardiol (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2027-01-01T00:00:00+00:00",
-      "age_days": -32,
+      "age_days": -30,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42892471/",
       "summary": "Peer-reviewed clinical trial / study published in Int J Cardiol evaluating obesity & incretin therapies efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Obesity & Incretin Therapies",
@@ -1927,7 +1856,7 @@ window.ZETA_NEWS_FEED = {
       "source": "Eur J Gastroenterol Hepatol (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2027-01-01T00:00:00+00:00",
-      "age_days": -32,
+      "age_days": -30,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42911071/",
       "summary": "Peer-reviewed clinical trial / study published in Eur J Gastroenterol Hepatol evaluating gastroenterology & p-cab efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Gastroenterology",
@@ -1968,7 +1897,7 @@ window.ZETA_NEWS_FEED = {
       "source": "Biochem Biophys Res Commun (PubMed)",
       "source_id": "pubmed_dynamic",
       "published_at": "2026-12-17T00:00:00+00:00",
-      "age_days": -17,
+      "age_days": -15,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044327/",
       "summary": "Peer-reviewed clinical trial / study published in Biochem Biophys Res Commun evaluating diabetes & sglt2/dpp4 efficacy, therapeutic protocols, and patient outcomes.",
       "primary_therapeutic_area": "Diabetes & Metabolic Disease",
@@ -2002,129 +1931,12 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "Antidiabetic therapy update; evaluate positioning versus standard of care."
     },
     {
-      "id": "zeta_intel_20261201_7df59e58",
-      "title": "SGLT2 inhibitors for peripartum cardiomyopathy: A call for a dedicated trial",
-      "source": "Am Heart J Plus (PubMed)",
-      "source_id": "pubmed_dynamic",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "age_days": -1,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43022501/",
-      "summary": "Peer-reviewed clinical trial / study published in Am Heart J Plus evaluating diabetes & sglt2/dpp4 efficacy, therapeutic protocols, and patient outcomes.",
-      "primary_therapeutic_area": "Diabetes & Metabolic Disease",
-      "secondary_therapeutic_areas": [],
-      "business_units": [
-        "DIAB"
-      ],
-      "molecules": [],
-      "mechanisms": [],
-      "companies": [],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "Clinical Trial",
-        "Clinical Result"
-      ],
-      "tags": [
-        "Clinical Result",
-        "Clinical Trial",
-        "Diabetes & Metabolic Disease",
-        "Global"
-      ],
-      "opportunity_type": null,
-      "opportunity_sublabel": null,
-      "importance": 3,
-      "relevance": 55,
-      "impact": "MEDIUM",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "Antidiabetic therapy update; evaluate positioning versus standard of care."
-    },
-    {
-      "id": "zeta_intel_20261201_8e5d4bfd",
-      "title": "Dose-Specific Network Meta-Analysis of Mineralocorticoid Receptor Antagonists in CKD",
-      "source": "Kidney Int Rep (PubMed)",
-      "source_id": "pubmed_dynamic",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "age_days": -1,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42965115/",
-      "summary": "Peer-reviewed clinical trial / study published in Kidney Int Rep evaluating cardio-renal-metabolic efficacy, therapeutic protocols, and patient outcomes.",
-      "primary_therapeutic_area": "Cardio-Renal-Metabolic",
-      "secondary_therapeutic_areas": [],
-      "business_units": [
-        "Cluster"
-      ],
-      "molecules": [],
-      "mechanisms": [],
-      "companies": [],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "Clinical Trial",
-        "Clinical Result"
-      ],
-      "tags": [
-        "Cardio-Renal-Metabolic",
-        "Clinical Result",
-        "Clinical Trial",
-        "Global"
-      ],
-      "opportunity_type": null,
-      "opportunity_sublabel": null,
-      "importance": 3,
-      "relevance": 55,
-      "impact": "MEDIUM",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "Cardio-renal clinical evidence supporting combined organ-protection messaging for Cluster sales teams."
-    },
-    {
-      "id": "zeta_intel_20261201_59954380",
-      "title": "Real-world comparative effectiveness and safety of direct oral anticoagulants versus warfarin in patients with atrial fibrillation",
-      "source": "Int J Cardiol Cardiovasc Risk Prev (PubMed)",
-      "source_id": "pubmed_dynamic",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "age_days": -1,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42965030/",
-      "summary": "Peer-reviewed clinical trial / study published in Int J Cardiol Cardiovasc Risk Prev evaluating cardio-renal-metabolic efficacy, therapeutic protocols, and patient outcomes.",
-      "primary_therapeutic_area": "Cardio-Renal-Metabolic",
-      "secondary_therapeutic_areas": [],
-      "business_units": [
-        "Cluster"
-      ],
-      "molecules": [],
-      "mechanisms": [],
-      "companies": [],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "Clinical Trial",
-        "Clinical Result"
-      ],
-      "tags": [
-        "Cardio-Renal-Metabolic",
-        "Clinical Result",
-        "Clinical Trial",
-        "Global"
-      ],
-      "opportunity_type": null,
-      "opportunity_sublabel": null,
-      "importance": 3,
-      "relevance": 55,
-      "impact": "MEDIUM",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "Cardio-renal clinical evidence supporting combined organ-protection messaging for Cluster sales teams."
-    },
-    {
       "id": "zeta_intel_20261118_b7ba663c",
       "title": "Drug Recall (Class II): ORL Organic Oral Care Cinnamint toothpaste, 4 oz., ORL, ORL Labs, LLC, Scottsdale, Arizona, USA UPC# 850006245512 — ORL Labs LLC",
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-18T00:00:00+00:00",
-      "age_days": 12,
+      "age_days": 14,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0176-2027",
       "summary": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
       "primary_therapeutic_area": "Women's Health",
@@ -2166,7 +1978,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-18T00:00:00+00:00",
-      "age_days": 12,
+      "age_days": 14,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0177-2027",
       "summary": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
       "primary_therapeutic_area": "Women's Health",
@@ -2208,7 +2020,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-18T00:00:00+00:00",
-      "age_days": 12,
+      "age_days": 14,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0180-2027",
       "summary": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
       "primary_therapeutic_area": "Women's Health",
@@ -2250,7 +2062,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-18T00:00:00+00:00",
-      "age_days": 12,
+      "age_days": 14,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0178-2027",
       "summary": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
       "primary_therapeutic_area": "Women's Health",
@@ -2292,7 +2104,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-18T00:00:00+00:00",
-      "age_days": 12,
+      "age_days": 14,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0179-2027",
       "summary": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
       "primary_therapeutic_area": "Women's Health",
@@ -2334,7 +2146,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Drug Enforcement (openFDA)",
       "source_id": "fda_drug_enforcement",
       "published_at": "2026-11-18T00:00:00+00:00",
-      "age_days": 12,
+      "age_days": 14,
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_fulltext=D-0175-2027",
       "summary": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
       "primary_therapeutic_area": "Women's Health",
@@ -2371,44 +2183,80 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "Drug safety/recall signal involving Estradiol; assess exposure for comparable products in the Cluster portfolio."
     },
     {
-      "id": "zeta_intel_20261123_329f265b",
-      "title": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
+      "id": "zeta_intel_20261201_15d12841",
+      "title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
       "source": "BioPharma Dive",
       "source_id": "biopharma_dive",
-      "published_at": "2026-11-23T16:17:09+00:00",
-      "age_days": 7,
-      "url": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
-      "summary": "The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's.",
-      "primary_therapeutic_area": "General Strategic Intelligence",
+      "published_at": "2026-12-01T17:19:00+00:00",
+      "age_days": 0,
+      "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+      "summary": "Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies.",
+      "primary_therapeutic_area": "Neuroscience & Pain",
       "secondary_therapeutic_areas": [],
       "business_units": [
-        "Corporate"
+        "GIT"
       ],
       "molecules": [],
       "mechanisms": [],
-      "companies": [
-        "Eli Lilly"
-      ],
+      "companies": [],
       "brands": [],
       "geography": "Global",
       "intelligence_types": [
-        "M&A"
+        "Market Access"
       ],
       "tags": [
-        "Eli Lilly",
-        "General Strategic Intelligence",
         "Global",
-        "M&A"
+        "Market Access",
+        "Neuroscience & Pain"
       ],
       "opportunity_type": null,
       "opportunity_sublabel": null,
-      "importance": 2,
-      "relevance": 49,
-      "impact": "LOW",
+      "importance": 3,
+      "relevance": 52,
+      "impact": "MEDIUM",
       "breaking": false,
       "is_live": true,
       "is_academic_noise": false,
-      "why_it_matters": "External strategic intelligence relevant to Corporate commercial planning and territory execution."
+      "why_it_matters": "Neuropathic pain insight relevant to peripheral neuropathy management and prescription volume."
+    },
+    {
+      "id": "zeta_intel_20261201_8465ea82",
+      "title": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
+      "source": "BioPharma Dive",
+      "source_id": "biopharma_dive",
+      "published_at": "2026-12-01T17:13:00+00:00",
+      "age_days": 0,
+      "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
+      "summary": "The deal hands Shionogi full control of a medication U.S. regulators turned back in 2023 but has since come through in late-stage testing.",
+      "primary_therapeutic_area": "Dermatology",
+      "secondary_therapeutic_areas": [],
+      "business_units": [
+        "GIT"
+      ],
+      "molecules": [],
+      "mechanisms": [
+        "Antifungal"
+      ],
+      "companies": [],
+      "brands": [],
+      "geography": "Global",
+      "intelligence_types": [
+        "Market Access"
+      ],
+      "tags": [
+        "Dermatology",
+        "Global",
+        "Market Access"
+      ],
+      "opportunity_type": null,
+      "opportunity_sublabel": null,
+      "importance": 3,
+      "relevance": 52,
+      "impact": "MEDIUM",
+      "breaking": false,
+      "is_live": true,
+      "is_academic_noise": false,
+      "why_it_matters": "External strategic intelligence relevant to GIT commercial planning and territory execution."
     },
     {
       "id": "zeta_intel_20261123_53106bb7",
@@ -2416,7 +2264,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-11-23T18:25:08+00:00",
-      "age_days": 7,
+      "age_days": 8,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
       "summary": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
       "primary_therapeutic_area": "Pediatrics",
@@ -2453,7 +2301,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-11-18T19:13:26+00:00",
-      "age_days": 11,
+      "age_days": 13,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
       "summary": "FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).",
       "primary_therapeutic_area": "Pediatrics",
@@ -2490,7 +2338,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-10-01T19:02:08+00:00",
-      "age_days": 59,
+      "age_days": 61,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-heart-valve-designed-grow-children",
       "summary": "The U.S. Food and Drug Administration today approved the Autus Size-Adjustable Valve, a surgically implanted pulmonary heart valve for pediatric patients with congenital pulmonary valve disease.",
       "primary_therapeutic_area": "Pediatrics",
@@ -2514,7 +2362,7 @@ window.ZETA_NEWS_FEED = {
       "opportunity_type": null,
       "opportunity_sublabel": null,
       "importance": 2,
-      "relevance": 46,
+      "relevance": 44,
       "impact": "LOW",
       "breaking": false,
       "is_live": true,
@@ -2527,7 +2375,7 @@ window.ZETA_NEWS_FEED = {
       "source": "PharmaBoardroom (MENA & Emerging Markets)",
       "source_id": "pharma_boardroom",
       "published_at": "2026-07-31T11:31:21+00:00",
-      "age_days": 122,
+      "age_days": 124,
       "url": "https://pharmaboardroom.com/ispor-announces-the-healthcare-investment-summit-2026/",
       "summary": "Held September 22–23 in San Francisco, CA; the Summit will convene healthcare investors, industry leaders, and innovators to discuss the latest investment strategies and advances shaping the healthcare landscape Lawrenceville, NJ, USA—July 20, 2026—ISPOR—The Professional Society for Health Economics and Outcomes...",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -2559,12 +2407,123 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "External strategic intelligence relevant to Corporate commercial planning and territory execution."
     },
     {
+      "id": "zeta_intel_20261201_e1ca6099",
+      "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
+      "source": "BioPharma Dive",
+      "source_id": "biopharma_dive",
+      "published_at": "2026-12-01T23:15:00+00:00",
+      "age_days": 0,
+      "url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
+      "summary": "New study results suggest Icotyde, a pill J&J expects to bank more than $10 billion annually, could be just as effective as injectable biologics for the tough-to-treat autoimmune condition.",
+      "primary_therapeutic_area": "Emerging Technologies & Pipeline",
+      "secondary_therapeutic_areas": [],
+      "business_units": [
+        "Corporate"
+      ],
+      "molecules": [],
+      "mechanisms": [],
+      "companies": [],
+      "brands": [],
+      "geography": "Global",
+      "intelligence_types": [
+        "Clinical Result"
+      ],
+      "tags": [
+        "Clinical Result",
+        "Emerging Technologies & Pipeline",
+        "Global"
+      ],
+      "opportunity_type": null,
+      "opportunity_sublabel": null,
+      "importance": 2,
+      "relevance": 36,
+      "impact": "LOW",
+      "breaking": false,
+      "is_live": true,
+      "is_academic_noise": false,
+      "why_it_matters": "External strategic intelligence relevant to Corporate commercial planning and territory execution."
+    },
+    {
+      "id": "zeta_intel_20261201_2d3ac85f",
+      "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+      "source": "BioPharma Dive",
+      "source_id": "biopharma_dive",
+      "published_at": "2026-12-01T17:03:00+00:00",
+      "age_days": 0,
+      "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
+      "summary": "The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term.",
+      "primary_therapeutic_area": "General Strategic Intelligence",
+      "secondary_therapeutic_areas": [],
+      "business_units": [
+        "Corporate"
+      ],
+      "molecules": [],
+      "mechanisms": [],
+      "companies": [],
+      "brands": [],
+      "geography": "Global",
+      "intelligence_types": [
+        "Market Access"
+      ],
+      "tags": [
+        "General Strategic Intelligence",
+        "Global",
+        "Market Access"
+      ],
+      "opportunity_type": null,
+      "opportunity_sublabel": null,
+      "importance": 2,
+      "relevance": 36,
+      "impact": "LOW",
+      "breaking": false,
+      "is_live": true,
+      "is_academic_noise": false,
+      "why_it_matters": "External strategic intelligence relevant to Corporate commercial planning and territory execution."
+    },
+    {
+      "id": "zeta_intel_20261201_f96025cc",
+      "title": "Biopharma layoffs are easing, but will it last?",
+      "source": "BioPharma Dive",
+      "source_id": "biopharma_dive",
+      "published_at": "2026-12-01T11:48:00+00:00",
+      "age_days": 0,
+      "url": "https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940/",
+      "summary": "Funding challenges, interest rate uncertainty and rising competition from China could impact the sector’s layoff picture in the coming months.",
+      "primary_therapeutic_area": "General Strategic Intelligence",
+      "secondary_therapeutic_areas": [],
+      "business_units": [
+        "Corporate"
+      ],
+      "molecules": [],
+      "mechanisms": [],
+      "companies": [],
+      "brands": [],
+      "geography": "Global",
+      "intelligence_types": [
+        "Market Access"
+      ],
+      "tags": [
+        "General Strategic Intelligence",
+        "Global",
+        "Market Access"
+      ],
+      "opportunity_type": null,
+      "opportunity_sublabel": null,
+      "importance": 2,
+      "relevance": 36,
+      "impact": "LOW",
+      "breaking": false,
+      "is_live": true,
+      "is_academic_noise": false,
+      "why_it_matters": "External strategic intelligence relevant to Corporate commercial planning and territory execution."
+    },
+    {
       "id": "zeta_intel_20261130_8e18bb58",
       "title": "Summit shares rebound with frontline lung cancer data",
       "source": "BioPharma Dive",
       "source_id": "biopharma_dive",
       "published_at": "2026-11-30T17:22:00+00:00",
-      "age_days": 0,
+      "age_days": 1,
       "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
       "summary": "A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -2601,7 +2560,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-11-23T15:55:37+00:00",
-      "age_days": 7,
+      "age_days": 8,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
       "summary": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -2638,7 +2597,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-11-17T20:32:16+00:00",
-      "age_days": 12,
+      "age_days": 14,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
       "summary": "FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -2675,7 +2634,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-11-17T19:15:22+00:00",
-      "age_days": 12,
+      "age_days": 14,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
       "summary": "FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -2712,7 +2671,7 @@ window.ZETA_NEWS_FEED = {
       "source": "BioPharma Dive",
       "source_id": "biopharma_dive",
       "published_at": "2026-11-25T16:26:00+00:00",
-      "age_days": 5,
+      "age_days": 6,
       "url": "https://www.biopharmadive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875717/",
       "summary": "Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -2749,7 +2708,7 @@ window.ZETA_NEWS_FEED = {
       "source": "BioPharma Dive",
       "source_id": "biopharma_dive",
       "published_at": "2026-11-25T16:24:00+00:00",
-      "age_days": 5,
+      "age_days": 6,
       "url": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
       "summary": "It’s the second big change to Bristol Myers’ executive ranks this month. Elsewhere, Cogent secured a cancer drug approval while Arcus Biosciences and Belite Bio hit setbacks.",
       "primary_therapeutic_area": "Emerging Technologies & Pipeline",
@@ -2781,86 +2740,12 @@ window.ZETA_NEWS_FEED = {
       "why_it_matters": "New market entrant in Emerging Technologies & Pipeline; assess differentiation and share-of-voice impact."
     },
     {
-      "id": "zeta_intel_20261124_91ead663",
-      "title": "FDA approves BridgeBio muscular dystrophy drug",
-      "source": "BioPharma Dive",
-      "source_id": "biopharma_dive",
-      "published_at": "2026-11-24T16:36:00+00:00",
-      "age_days": 6,
-      "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
-      "summary": "Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better.",
-      "primary_therapeutic_area": "General Strategic Intelligence",
-      "secondary_therapeutic_areas": [],
-      "business_units": [
-        "Corporate"
-      ],
-      "molecules": [],
-      "mechanisms": [],
-      "companies": [],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "Market Access"
-      ],
-      "tags": [
-        "General Strategic Intelligence",
-        "Global",
-        "Market Access"
-      ],
-      "opportunity_type": null,
-      "opportunity_sublabel": null,
-      "importance": 2,
-      "relevance": 34,
-      "impact": "LOW",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "External strategic intelligence relevant to Corporate commercial planning and territory execution."
-    },
-    {
-      "id": "zeta_intel_20261124_986d7157",
-      "title": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
-      "source": "BioPharma Dive",
-      "source_id": "biopharma_dive",
-      "published_at": "2026-11-24T15:36:00+00:00",
-      "age_days": 6,
-      "url": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
-      "summary": "The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product.",
-      "primary_therapeutic_area": "General Strategic Intelligence",
-      "secondary_therapeutic_areas": [],
-      "business_units": [
-        "Corporate"
-      ],
-      "molecules": [],
-      "mechanisms": [],
-      "companies": [],
-      "brands": [],
-      "geography": "Global",
-      "intelligence_types": [
-        "Market Access"
-      ],
-      "tags": [
-        "General Strategic Intelligence",
-        "Global",
-        "Market Access"
-      ],
-      "opportunity_type": null,
-      "opportunity_sublabel": null,
-      "importance": 2,
-      "relevance": 34,
-      "impact": "LOW",
-      "breaking": false,
-      "is_live": true,
-      "is_academic_noise": false,
-      "why_it_matters": "External strategic intelligence relevant to Corporate commercial planning and territory execution."
-    },
-    {
       "id": "zeta_intel_20261109_e9f242f4",
       "title": "FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-11-09T22:15:46+00:00",
-      "age_days": 20,
+      "age_days": 22,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
       "summary": "FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -2897,7 +2782,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-11-05T22:30:38+00:00",
-      "age_days": 24,
+      "age_days": 26,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma",
       "summary": "The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -2934,7 +2819,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-11-02T13:56:06+00:00",
-      "age_days": 28,
+      "age_days": 29,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality",
       "summary": "The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -2971,7 +2856,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-10-30T20:32:08+00:00",
-      "age_days": 30,
+      "age_days": 32,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
       "summary": "The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -3008,7 +2893,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-10-20T19:40:38+00:00",
-      "age_days": 40,
+      "age_days": 42,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
       "summary": "FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -3045,7 +2930,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-10-20T13:03:14+00:00",
-      "age_days": 41,
+      "age_days": 42,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software",
       "summary": "The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -3082,7 +2967,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-10-19T16:19:38+00:00",
-      "age_days": 42,
+      "age_days": 43,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and",
       "summary": "The U.S. Food and Drug Administration today granted accelerated approval for a new use of the immunotherapy Jemperli (dostarlimab-gxly) that may allow some patients with locally advanced rectal cancer to avoid common treatments that can have a lasting impact on their daily life.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -3119,7 +3004,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-10-14T15:50:52+00:00",
-      "age_days": 47,
+      "age_days": 48,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-rare-disease-framework-initiative-develop-holistic-fit-purpose-framework-rare-disease",
       "summary": "The U.S. Food and Drug Administration, a division within the U.S. Department of Health and Human Services (HHS), today announced the Rare Disease Framework Initiative to reimagine the development of drugs and biologics for rare diseases.",
       "primary_therapeutic_area": "Emerging Technologies & Pipeline",
@@ -3156,7 +3041,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-10-14T15:14:51+00:00",
-      "age_days": 47,
+      "age_days": 48,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer",
       "summary": "FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Cancer",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -3193,7 +3078,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-10-05T13:02:06+00:00",
-      "age_days": 56,
+      "age_days": 57,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-seeks-public-input-support-ibogaine-research",
       "summary": "The U.S. Food and Drug Administration today announced a request for information (RFI) describing approaches the agency is considering for the design of early-phase clinical trials of ibogaine drug products and seeking public input on those approaches.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -3230,7 +3115,7 @@ window.ZETA_NEWS_FEED = {
       "source": "World Health Organization (WHO Global & Regional News)",
       "source_id": "who_global",
       "published_at": "2026-10-10T07:49:45+00:00",
-      "age_days": 51,
+      "age_days": 53,
       "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
       "summary": "Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the SCORE for Health Data Technical Package.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -3267,7 +3152,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-09-30T13:26:33+00:00",
-      "age_days": 61,
+      "age_days": 62,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-nationwide-effort-expand-scientific-expertise-and-consumer-voices-advisory-committees",
       "summary": "The U.S. Food and Drug Administration today announced a broad, nationwide recruitment effort to expand the range of qualified voices and perspectives on its advisory committees— the independent bodies that inform some of the most consequential decisions in American public health.",
       "primary_therapeutic_area": "General Strategic Intelligence",
@@ -3304,7 +3189,7 @@ window.ZETA_NEWS_FEED = {
       "source": "FDA Press Releases & Drug Approvals",
       "source_id": "fda_press",
       "published_at": "2026-09-29T21:01:07+00:00",
-      "age_days": 61,
+      "age_days": 63,
       "url": "http://www.fda.gov/news-events/press-announcements/fda-investigation-leads-charges-against-two-indian-nationals-involved-transnational-counterfeit-drug",
       "summary": "The U.S. Attorney’s Office for the Middle District of Florida and the Criminal Division of the U.S. Department of Justice today announced federal charges against Swapnadip Roy, 33, and Vicky Ramancha, 37, both Indian nationals.",
       "primary_therapeutic_area": "General Strategic Intelligence",
