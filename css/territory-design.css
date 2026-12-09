@@ -94,7 +94,7 @@
 body.tdl-mode #filter-bar-container,body.tdl-mode .filter-bar-wrap,body.tdl-mode #topbar-export-pdf{display:none!important}
 body.tdl-mode #ask-panel-slot:empty{display:none}
 
-.tdl .brief{border-top:4px solid #15803D}.tdl .bk{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
+.tdl .brief{border-top:4px solid #15803D}.tdl .bk{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
 .tdl .kp{background:var(--surface-alt);border:1px solid var(--border);border-radius:8px;padding:10px}.tdl .kp .l{font-size:11px;color:var(--fg-2);text-transform:uppercase;font-weight:600}.tdl .kp .v{font-size:20px;font-weight:650}
 .tdl .bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.tdl .bx{border:1px solid var(--border);border-radius:8px;padding:10px;background:#fff}
 .tdl .bh{display:flex;gap:8px;align-items:center;margin-bottom:6px}.tdl .steps{margin-top:12px;background:#F0FDF4;border:1px solid #BBF7D0;border-radius:8px;padding:10px 14px}.tdl .steps ol{margin:6px 0 0 18px;padding:0}.tdl .steps li{margin-bottom:4px}
