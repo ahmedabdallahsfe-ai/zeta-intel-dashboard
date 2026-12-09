@@ -125,6 +125,13 @@
       label: "Market growth forecast (in-house sales)",
       version: "20261202_1353_auto",
     },
+    // Territory Design Lab (2026-12-09) -- static snapshot (Structure.xlsx organogram + IQVIA territory Oct-30-2026 + CRM lists 1-Nov-2026)
+    territory_design: {
+      file: "cache/territory_design.data.js",
+      globalVar: "TERRITORY_DESIGN_DATA",
+      label: "Territory design lab (DIAB realignment)",
+      version: "20261209_tdl",
+    },
     // Market Dynamics & Treatment Shift (2026-10-13) -- etl/build_market_dynamics.py --cache (source: Total Market Intelligence)
     market_dynamics: {
       file: "cache/market_dynamics.data.js",
