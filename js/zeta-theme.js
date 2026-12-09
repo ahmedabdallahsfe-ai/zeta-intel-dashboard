@@ -29,7 +29,7 @@
     ['Overview',    ['executive']],
     ['Field Force', ['coverage', 'listintel', 'rep360', 'coaching', 'workingdays', 'sprint', 'sfe', 'territorydesign']],
     ['Sales',       ['sales', 'tomarket']],
-    ['Market',      ['iqvia', 'marketforecast', 'marketdynamics', 'territorymarket', 'marketintel', 'imsrx', 'marketnews', 'regulatory']]
+    ['Market',      ['iqvia', 'marketforecast', 'marketdynamics', 'territorymarket', 'moleculescores', 'marketintel', 'imsrx', 'marketnews', 'regulatory']]
   ];
   function buildSidebar() {
     var ul = document.querySelector('.sidebar-menu');

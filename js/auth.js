@@ -511,6 +511,11 @@
     return roleIn(MARKET_FORECAST_ROLES);
   }
 
+  // Molecule Scores (2026-12-09, Ahmed): IQVIA Egypt molecule scoring simple view -- SFE, BEX, VP, CEO (+ Admin).
+  function canViewMoleculeScores() {
+    return roleIn(MARKET_FORECAST_ROLES);
+  }
+
   // -------------------------------------------------------------------
   // COACHING INTELLIGENCE ACCESS (2026-08-31, Ahmed)
   // -------------------------------------------------------------------
@@ -928,6 +933,7 @@
     canViewMarketForecast: canViewMarketForecast,
     canViewMarketDynamics: canViewMarketDynamics,
     canViewTerritoryDesign: canViewTerritoryDesign,
+    canViewMoleculeScores: canViewMoleculeScores,
     TERRITORY_MARKET_ROLES: TERRITORY_MARKET_ROLES,
     LOCAL_PAGE_ROLES: LOCAL_PAGE_ROLES,
     canViewListIntel: canViewListIntel,

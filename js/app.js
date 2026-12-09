@@ -758,6 +758,8 @@ function startAppBody() {
       titleEl.textContent = "Zeta Commercial Excellence Dashboard - Market Dynamics & Treatment Shift";
     } else if (tab === "territorydesign") {
       titleEl.textContent = "Zeta Commercial Excellence Dashboard - Territory Design Lab";
+    } else if (tab === "moleculescores") {
+      titleEl.textContent = "Zeta Commercial Excellence Dashboard - Molecule Scores";
     } else if (tab === "bureview") {
       titleEl.textContent = "Zeta Commercial Excellence Dashboard - BU Business Review";
     } else if (tab === "workingdays") {
@@ -892,7 +894,7 @@ function startAppBody() {
   }
 
   // LOCAL-ONLY pages (2026-10-08) -- see renderRep360Tab / renderTerritoryMarketTab.
-  [["menu-item-rep360", "canViewRep360"], ["menu-item-territorymarket", "canViewTerritoryMarket"], ["menu-item-marketforecast", "canViewMarketForecast"], ["menu-item-marketdynamics", "canViewMarketDynamics"], ["menu-item-territorydesign", "canViewTerritoryDesign"]].forEach(([id, fn]) => {
+  [["menu-item-rep360", "canViewRep360"], ["menu-item-territorymarket", "canViewTerritoryMarket"], ["menu-item-marketforecast", "canViewMarketForecast"], ["menu-item-marketdynamics", "canViewMarketDynamics"], ["menu-item-territorydesign", "canViewTerritoryDesign"], ["menu-item-moleculescores", "canViewMoleculeScores"]].forEach(([id, fn]) => {
     const el = document.getElementById(id);
     if (el) el.style.display = (window.AUTH && typeof window.AUTH[fn] === "function" && window.AUTH[fn]()) ? "" : "none";
   });
@@ -1011,7 +1013,7 @@ function startAppBody() {
       if (currentTab === "executive" && window.ExecutiveDashboard) {
         window.ExecutiveDashboard.destroy();
       }
-      if (currentTab === "tomarket") {
+      if (currentTab === "tomarket" || currentTab === "moleculescores") {
         restoreGlobalFilterBar();
       }
       if (currentTab === "marketintel") {
@@ -1215,6 +1217,11 @@ function startAppBody() {
               window.SFEDashboard.destroy();
             }
             await renderTerritoryDesignTab(document.getElementById("app-root"));
+          } else if (tab === "moleculescores") {
+            if (window.SFEDashboard) {
+              window.SFEDashboard.destroy();
+            }
+            renderMoleculeScoresTab(document.getElementById("app-root"));
           } else if (tab === "bureview") {
             if (window.SFEDashboard) {
               window.SFEDashboard.destroy();
@@ -1634,6 +1641,30 @@ async function renderTerritoryDesignTab(container) {
   if (currentTab !== "territorydesign") return;
   if (window.TerritoryDesignDashboard) window.TerritoryDesignDashboard.init("app-root");
   else container.innerHTML = "<p style=\"padding:24px\">js/territory-design.js not found in the dashboard folder.</p>";
+}
+
+// Molecule Scores (2026-12-09): Ahmed's standalone "Molecule scores: simple view" page
+// (molecule-scores/index.html, self-contained: data + Chart.js inline) embedded in an
+// iframe, same full-bleed pattern as To-Market. SFE / BEX / VP / CEO (auth.js canViewMoleculeScores).
+// Bump MOLSCORES_VERSION whenever molecule-scores/index.html is replaced.
+function renderMoleculeScoresTab(container) {
+  if (!container) return;
+  document.body.classList.add("tomarket-mode");
+  const allowed = window.AUTH && typeof window.AUTH.canViewMoleculeScores === "function" ? window.AUTH.canViewMoleculeScores() : false;
+  if (!allowed) {
+    container.innerHTML = window.DS
+      ? `<div class="ds-page"><div style="max-width:520px;margin:80px auto;text-align:center;">${window.DS.emptyState({
+          icon: "\u{1F512}",
+          title: "Access restricted",
+          hint: "Molecule Scores is available to SFE, BEX, VP and CEO roles only.",
+        })}</div></div>`
+      : "<p>Access restricted.</p>";
+    return;
+  }
+  const MOLSCORES_VERSION = "20261209_ms1";
+  container.innerHTML = `<iframe id="tomarket-iframe" src="molecule-scores/index.html?v=${MOLSCORES_VERSION}" title="Molecule Scores" style="display:block;border:0;width:100%;height:100%;background:#fff;"></iframe>`;
+  sizeTomarketIframe();
+  window.addEventListener("resize", sizeTomarketIframe);
 }
 
 // Market Dynamics & Treatment Shift (2026-10-13): indication growth, class / market benchmarking,
