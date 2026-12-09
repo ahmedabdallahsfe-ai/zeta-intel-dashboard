@@ -89,19 +89,6 @@
       "prods": null,
       "role": "Line Manager"
     },
-    "ahmed.mohsen@zeta-pharma.com": {
-      "bu": [
-        "GIT"
-      ],
-      "dm1s": null,
-      "hash": "220525bda9a68b5b0e36dc7d84b748c3fccd62e41a715f55ccfb071c27ed9e57",
-      "lines": [
-        "GIT-III"
-      ],
-      "name": "Ahmed Mohsen AbdelGalil Hashish",
-      "prods": null,
-      "role": "Brand Manager"
-    },
     "ahmed.salama@zeta-pharma.com": {
       "bu": [
         "Cluster"
@@ -251,6 +238,19 @@
       "prods": null,
       "role": "Brand Manager"
     },
+    "fatma.esmail@zeta-pharma.com": {
+      "bu": [
+        "GIT"
+      ],
+      "dm1s": null,
+      "hash": "d5b31dc6e52f00f961a055036ef3ef49791d36ae1a05fee4b6d1a47e8b66e016",
+      "lines": [
+        "GIT-III"
+      ],
+      "name": "Fatma Esmail",
+      "prods": null,
+      "role": "Brand Manager"
+    },
     "gehad.ahmed@zeta-pharma.com": {
       "bu": [
         "DIAB"
@@ -372,6 +372,19 @@
       "name": "Mahmoud Mokhtar Elsayed Mohamed",
       "prods": null,
       "role": "Line Manager"
+    },
+    "marina.atef@zeta-pharma.com": {
+      "bu": [
+        "GIT"
+      ],
+      "dm1s": null,
+      "hash": "41f21fd72ae2b59745f89de5c96274a117c9560aa4e928b8102865552388431d",
+      "lines": [
+        "GIT-II"
+      ],
+      "name": "Marina Atef",
+      "prods": null,
+      "role": "Brand Manager"
     },
     "mark.emad@zeta-pharma.com": {
       "bu": [

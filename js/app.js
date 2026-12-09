@@ -756,6 +756,8 @@ function startAppBody() {
       titleEl.textContent = "Zeta Commercial Excellence Dashboard - Market Growth Forecast";
     } else if (tab === "marketdynamics") {
       titleEl.textContent = "Zeta Commercial Excellence Dashboard - Market Dynamics & Treatment Shift";
+    } else if (tab === "territorydesign") {
+      titleEl.textContent = "Zeta Commercial Excellence Dashboard - Territory Design Lab";
     } else if (tab === "bureview") {
       titleEl.textContent = "Zeta Commercial Excellence Dashboard - BU Business Review";
     } else if (tab === "workingdays") {
@@ -890,7 +892,7 @@ function startAppBody() {
   }
 
   // LOCAL-ONLY pages (2026-10-08) -- see renderRep360Tab / renderTerritoryMarketTab.
-  [["menu-item-rep360", "canViewRep360"], ["menu-item-territorymarket", "canViewTerritoryMarket"], ["menu-item-marketforecast", "canViewMarketForecast"], ["menu-item-marketdynamics", "canViewMarketDynamics"]].forEach(([id, fn]) => {
+  [["menu-item-rep360", "canViewRep360"], ["menu-item-territorymarket", "canViewTerritoryMarket"], ["menu-item-marketforecast", "canViewMarketForecast"], ["menu-item-marketdynamics", "canViewMarketDynamics"], ["menu-item-territorydesign", "canViewTerritoryDesign"]].forEach(([id, fn]) => {
     const el = document.getElementById(id);
     if (el) el.style.display = (window.AUTH && typeof window.AUTH[fn] === "function" && window.AUTH[fn]()) ? "" : "none";
   });
@@ -1041,6 +1043,9 @@ function startAppBody() {
       }
       if (currentTab === "marketdynamics" && window.MarketDynamicsDashboard) {
         window.MarketDynamicsDashboard.destroy();
+      }
+      if (currentTab === "territorydesign" && window.TerritoryDesignDashboard) {
+        window.TerritoryDesignDashboard.destroy();
       }
       if (currentTab === "bureview" && window.BuReviewDashboard) {
         window.BuReviewDashboard.destroy();
@@ -1205,6 +1210,11 @@ function startAppBody() {
               window.SFEDashboard.destroy();
             }
             await renderMarketDynamicsTab(document.getElementById("app-root"));
+          } else if (tab === "territorydesign") {
+            if (window.SFEDashboard) {
+              window.SFEDashboard.destroy();
+            }
+            await renderTerritoryDesignTab(document.getElementById("app-root"));
           } else if (tab === "bureview") {
             if (window.SFEDashboard) {
               window.SFEDashboard.destroy();
@@ -1600,6 +1610,30 @@ async function renderMarketForecastTab(container) {
   if (currentTab !== "marketforecast") return;
   if (window.MarketForecastDashboard) window.MarketForecastDashboard.init("app-root");
   else container.innerHTML = "<p style=\"padding:24px\">js/market-forecast.js not found in the dashboard folder.</p>";
+}
+
+// Territory Design Lab (2026-12-09): DIAB 148-brick realignment at current headcount, validation vs
+// current structure, Market Geo Share, Arabic hints. SFE / BEX only (auth.js canViewTerritoryDesign).
+// JS, CSS and cache (cache/territory_design.data.js) load only when the tab is opened.
+async function renderTerritoryDesignTab(container) {
+  if (!container) return;
+  const allowed = window.AUTH && typeof window.AUTH.canViewTerritoryDesign === "function" ? window.AUTH.canViewTerritoryDesign() : false;
+  if (!allowed) {
+    container.innerHTML = window.DS
+      ? `<div class="ds-page"><div style="max-width:520px;margin:80px auto;text-align:center;">${window.DS.emptyState({
+          icon: "\u{1F512}",
+          title: "Access restricted",
+          hint: "The Territory Design Lab is available to SFE and BEX roles only.",
+        })}</div></div>`
+      : "<p>Access restricted.</p>";
+    return;
+  }
+  container.innerHTML = '<div style="padding:40px;text-align:center;color:#64748B">Loading Territory Design Lab…</div>';
+  await Promise.all([loadLocalAsset("css/territory-design.css?v=20261209_tdl"), loadLocalAsset("js/territory-design.js?v=20261209_tdl"),
+    window.CacheLoader ? window.CacheLoader.ensure("territory_design") : Promise.resolve(false)]);
+  if (currentTab !== "territorydesign") return;
+  if (window.TerritoryDesignDashboard) window.TerritoryDesignDashboard.init("app-root");
+  else container.innerHTML = "<p style=\"padding:24px\">js/territory-design.js not found in the dashboard folder.</p>";
 }
 
 // Market Dynamics & Treatment Shift (2026-10-13): indication growth, class / market benchmarking,

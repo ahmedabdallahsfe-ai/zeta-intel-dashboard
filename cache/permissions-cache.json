@@ -65,16 +65,6 @@
       ],
       "role": "Line Manager"
     },
-    "ahmed.mohsen@zeta-pharma.com": {
-      "bu": [
-        "GIT"
-      ],
-      "canExport": true,
-      "lines": [
-        "GIT-III"
-      ],
-      "role": "Brand Manager"
-    },
     "ahmed.salama@zeta-pharma.com": {
       "bu": [
         "Cluster"
@@ -164,6 +154,16 @@
       ],
       "role": "Brand Manager"
     },
+    "fatma.esmail@zeta-pharma.com": {
+      "bu": [
+        "GIT"
+      ],
+      "canExport": true,
+      "lines": [
+        "GIT-III"
+      ],
+      "role": "Brand Manager"
+    },
     "gehad.ahmed@zeta-pharma.com": {
       "bu": [
         "DIAB"
@@ -246,6 +246,16 @@
         "DIAB-IV"
       ],
       "role": "Line Manager"
+    },
+    "marina.atef@zeta-pharma.com": {
+      "bu": [
+        "GIT"
+      ],
+      "canExport": true,
+      "lines": [
+        "GIT-II"
+      ],
+      "role": "Brand Manager"
     },
     "mark.emad@zeta-pharma.com": {
       "bu": [

@@ -505,6 +505,11 @@
     return roleIn(SFE_BEX_ROLES);   // unchanged audience (not shared with CEO / VP)
   }
 
+  // Territory Design Lab (2026-12-09, Ahmed): DIAB 148-brick realignment at current headcount -- SFE + BEX only.
+  function canViewTerritoryDesign() {
+    return roleIn(SFE_BEX_ROLES);
+  }
+
   // -------------------------------------------------------------------
   // COACHING INTELLIGENCE ACCESS (2026-08-31, Ahmed)
   // -------------------------------------------------------------------
@@ -921,6 +926,7 @@
     canViewTerritoryMarket: canViewTerritoryMarket,
     canViewMarketForecast: canViewMarketForecast,
     canViewMarketDynamics: canViewMarketDynamics,
+    canViewTerritoryDesign: canViewTerritoryDesign,
     TERRITORY_MARKET_ROLES: TERRITORY_MARKET_ROLES,
     LOCAL_PAGE_ROLES: LOCAL_PAGE_ROLES,
     canViewListIntel: canViewListIntel,
