@@ -506,8 +506,9 @@
   }
 
   // Territory Design Lab (2026-12-09, Ahmed): DIAB 148-brick realignment at current headcount -- SFE + BEX only.
+  // 2026-12-09 (Ahmed): "show updates to vp and ceo" -> CEO and VP added (same audience as Market Forecast).
   function canViewTerritoryDesign() {
-    return roleIn(SFE_BEX_ROLES);
+    return roleIn(MARKET_FORECAST_ROLES);
   }
 
   // -------------------------------------------------------------------
