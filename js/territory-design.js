@@ -131,6 +131,18 @@ function render(){const rs=rows();rs.forEach(t=>{t.nb=t.bl.length;t.cgeo=(t.cur|
  t.querySelectorAll('th[data-k]').forEach(th=>th.onclick=e=>{if(e.target.closest('.hint'))return;const k=th.dataset.k;sd=sk==k?-sd:-1;sk=k;render()});
  t.querySelectorAll('tbody tr').forEach(tr=>tr.onclick=()=>open(+tr.dataset.i))}
 fR.onchange=render;q.oninput=render;const dr=$('dr');
+function curBlock(r){const cb=(D.CUR||{})[r.line+'|'+r.pos]||[];if(!cb.length)return '';
+ const cur=new Set(cb.flatMap(x=>x[2])),nw=new Set(r.bl.flatMap(b=>D.MB[b[0]]||[]));
+ const kept=[...cur].filter(m=>nw.has(m)),lost=[...cur].filter(m=>!nw.has(m)),gain=[...nw].filter(m=>!cur.has(m));
+ const chip=(m,c)=>`<span class="mb" style="${c=='k'?'border-color:#86efac;background:#f0fdf4':c=='l'?'border-color:#fca5a5;background:#fef2f2;text-decoration:line-through':'border-color:#93c5fd;background:#eff6ff'}">${m}</span>`;
+ const rows=cb.map(([b,sh,mic,oth])=>{const shared=oth.length>0;const full=(D.MB[b]||[]).length;
+  const who=oth.map(o=>`<div class="note">${o[0]} · ${o[1]}${o[3].length?` — <b>same micro-bricks:</b> ${o[3].join(', ')}`:` — other micro-bricks (${o[4]})`}</div>`).join('');
+  return `<tr><td class="l"><b>${b}</b><div class="note">${mic.length} of ${full} micro-bricks · responsibility ${pc(sh)}</div></td><td class="l">${shared?'<span class="chip a-build">Shared</span>':'<span class="chip a-def">Sole</span>'}${who}</td></tr><tr><td colspan="2" class="l"><div class="mbs">${mic.map(m=>chip(m,nw.has(m)?'k':'l')).join('')}</div></td></tr>`}).join('');
+ return `<h2 style="margin-top:14px">Today — ${r.pos}: ${cb.length} bricks, ${cur.size} micro-bricks <span class="hint" data-ar="الوضع الحالي لنفس الوظيفة: البريكات والمايكرو بريك المسؤول عنها اليوم من الهيكل التنظيمي. مشترك = نفس البريك عليه مندوب آخر من نفس الخط (مع توضيح هل يتقاسمون نفس المايكرو بريك أم مايكرو بريك مختلفة). الأخضر = يبقى معه، الأحمر المشطوب = يخرج منه.">ⓘ</span></h2>
+ <div class="minis" style="grid-template-columns:repeat(3,1fr)"><div class="mini"><div class="l">Micro-bricks kept</div><div class="v up">${kept.length}</div></div><div class="mini"><div class="l">Micro-bricks lost</div><div class="v dn">${lost.length}</div></div><div class="mini"><div class="l">Micro-bricks gained</div><div class="v" style="color:#1d4ed8">${gain.length}</div></div></div>
+ <table><thead><tr><th class="l">148 brick today</th><th class="l">Shared with (same line)</th></tr></thead><tbody>${rows}</tbody></table>
+ ${gain.length?`<div class="note" style="margin-top:8px"><b>Gained in the proposal:</b></div><div class="mbs">${gain.map(m=>chip(m,'g')).join('')}</div>`:''}
+ <div class="note" style="margin-top:6px">Green = stays · red struck = leaves · blue = new.</div>`}
 function open(i){const r=D.T[i];
  dr.innerHTML=`<button class="x" onclick="this.closest('.drawer').classList.remove('open')">×</button><h1>${r.name}</h1><div class="sub">${r.region} · ${r.line} · ${BRN[r.line]} · ${MEASN[MEAS]} · ${SECN[SEC]}</div>
  <div class="minis"><div class="mini"><div class="l">Assigned</div><div class="v" style="font-size:13px">${r.rep}</div><div class="note">${r.pos}</div></div>
@@ -145,7 +157,8 @@ function open(i){const r=D.T[i];
  <tr><td class="l">HCP / HCO listed</td><td>${f0((r.cur||{}).h)} / ${f0((r.cur||{}).c)}</td><td>${f0(r.h)} / ${f0(r.c)}</td></tr>
  <tr><td class="l">Bricks (shared)</td><td>${(r.cur||{}).nb||0} (${(r.cur||{}).nbShared||0})</td><td>${r.bl.length} (${r.bl.filter(b=>b[1]<1).length})</td></tr>
  <tr><td class="l">Governorates</td><td>${(r.cur||{}).ngov||0}</td><td>${r.ngov}</td></tr></tbody></table>
- <h2 style="margin-top:14px">Bricks (${r.bl.length}) and their micro-bricks (${r.nmi})</h2>
+ ${curBlock(r)}
+ <h2 style="margin-top:14px">Proposed — bricks (${r.bl.length}) and their micro-bricks (${r.nmi})</h2>
  <table><thead><tr><th class="l">148 brick</th><th>Part</th><th>Market</th><th>HCP</th><th>Index</th><th class="l">Today with</th></tr></thead><tbody>${r.bl.map(b=>`<tr><td class="l"><b>${b[0]}</b><div class="note">${b[2]}</div></td><td>${b[1]<1?pc(b[1]):'100%'}</td><td>${Mf(b[4])}</td><td>${f1(b[5])}</td><td>${f2(b[3])}</td><td class="l ${b[6]==r.pos?'up':'dn'}">${b[6]==r.pos?'same position':b[6]}</td></tr><tr><td colspan="6" class="l"><div class="mbs">${(D.MB[b[0]]||[]).map(m=>`<span class="mb">${m}</span>`).join('')}</div></td></tr>`).join('')}</tbody></table>`;
  dr.classList.add('open')}
 $('xl').onclick=()=>{const h=['Line','Measure','Sector','Proposed territory','Region','Position','Rep','DM','148 Brick','Part of brick','IQVIA Territory','Micro-bricks (702)','Brick market (part)','HCP (part)','Index (part)','Brick today with','Territory index today','Territory index proposed','Geo share today','Geo share proposed'];

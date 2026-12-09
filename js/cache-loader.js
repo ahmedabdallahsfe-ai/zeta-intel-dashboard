@@ -130,7 +130,7 @@
       file: "cache/territory_design.data.js",
       globalVar: "TERRITORY_DESIGN_DATA",
       label: "Territory design lab (DIAB realignment)",
-      version: "20261209_tdl",
+      version: "20261209_tdl2",
     },
     // Market Dynamics & Treatment Shift (2026-10-13) -- etl/build_market_dynamics.py --cache (source: Total Market Intelligence)
     market_dynamics: {
