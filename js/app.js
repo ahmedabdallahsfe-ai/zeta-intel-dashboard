@@ -1636,7 +1636,7 @@ async function renderTerritoryDesignTab(container) {
     return;
   }
   container.innerHTML = '<div style="padding:40px;text-align:center;color:#64748B">Loading Territory Design Lab…</div>';
-  await Promise.all([loadLocalAsset("css/territory-design.css?v=20261209_tdl8"), loadLocalAsset("js/territory-design.js?v=20261209_tdl8"),
+  await Promise.all([loadLocalAsset("css/territory-design.css?v=20261210_tdl9"), loadLocalAsset("js/territory-design.js?v=20261210_tdl9"),
     window.CacheLoader ? window.CacheLoader.ensure("territory_design") : Promise.resolve(false)]);
   if (currentTab !== "territorydesign") return;
   if (window.TerritoryDesignDashboard) window.TerritoryDesignDashboard.init("app-root");
