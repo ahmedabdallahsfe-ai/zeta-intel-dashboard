@@ -59,6 +59,7 @@ LINE_BU = {l: b for b, ls in BU_LINES.items() for l in ls}
 ALL_LINES = [l for ls in BU_LINES.values() for l in ls]
 TEAM_OF = {'CHC_SALES': 'CHC_Sales', 'Derma': 'DERMA', 'NEUROSCIENCE': 'Neuroscience'}
 IQ_LINE_OF = {'CHC_SALES': 'CHC', 'NEUROSCIENCE': 'CNS'}
+BR_LINE_FOLD = {'NEUROSCIENCE-I': 'NEUROSCIENCE', 'NEUROSCIENCE-II': 'NEUROSCIENCE'}  # 2026-12-17: Sales splits Neuroscience from Oct-2026; the review keeps one continuous line
 NOT_IN_BU_TOTAL = {'CHC_SALES'}   # dashboard rule: CHC BU = CHC line
 
 def K(s):
@@ -99,6 +100,7 @@ def build_sales():
         if m not in months:
             continue
         ln = L[r[1]]
+        ln = BR_LINE_FOLD.get(ln, ln)
         if ln not in LINE_BU:
             continue
         if mask & 16:

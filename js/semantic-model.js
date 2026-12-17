@@ -162,6 +162,8 @@
     "GIT-I": "GIT",
     "GIT-II": "GIT",
     "GIT-III": "GIT",
+    "NEUROSCIENCE-I": "GIT",   // 2026-12-17: Q4_SALES books Neuroscience as two lines from Oct-2026 (Ahmed: keep the split)
+    "NEUROSCIENCE-II": "GIT",
     "GIT_SALES": "GIT"   // 2026-11-05: in GIT BU, NOT in its total (BU_ROLLUP_EXCLUDED_LINES)
     // Deliberately absent: "Non-Promoted", "Other Markets" -> out of
     // scope per the business decision above; lineToBU() returns null.

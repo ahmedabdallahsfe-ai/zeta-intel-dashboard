@@ -4218,6 +4218,8 @@
     'GIT-III': ['NEXICURE PLUS CAP', 'NEXICURE PLUS SACHETS', 'NEXICURE PLUS'],
     'CNS': ['DUXNORZET', 'EPILOSAMIDE', 'EPILOSMIDE', 'VORTAXMODE', 'ZETAZOLEX'],
     'NEUROSCIENCE': ['DUXNORZET', 'EPILOSAMIDE', 'EPILOSMIDE', 'VORTAXMODE', 'ZETAZOLEX'],
+    'NEUROSCIENCE-I': ['DUXNORZET', 'EPILOSAMIDE', 'EPILOSMIDE', 'VORTAXMODE', 'ZETAZOLEX'],  // 2026-12-17 Oct split
+    'NEUROSCIENCE-II': ['DUXNORZET', 'EPILOSAMIDE', 'EPILOSMIDE', 'VORTAXMODE', 'ZETAZOLEX'],
     'Derma': ['BILASTIGEC', 'MEDIHYALO'],
     'DERMA': ['BILASTIGEC', 'MEDIHYALO'],
     'CVM-I': ['NEXIROZOVA', 'ZETACOLEST', 'ZETACOLEST PLUS'],
@@ -4243,6 +4245,7 @@
       normAllowed.add(l.toUpperCase());
       if (l.toUpperCase() === 'CNS') normAllowed.add('NEUROSCIENCE');
       if (l.toUpperCase() === 'NEUROSCIENCE') normAllowed.add('CNS');
+      if (/^NEUROSCIENCE-I{1,2}$/i.test(l)) { normAllowed.add('CNS'); normAllowed.add('NEUROSCIENCE'); }
       if (l.toUpperCase() === 'DERMA') normAllowed.add('DERMA');
       if (l.toUpperCase() === 'CHC') normAllowed.add('CHC_SALES');
       if (l.toUpperCase() === 'CHC_SALES') normAllowed.add('CHC');

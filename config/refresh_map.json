@@ -153,6 +153,7 @@
         "ZETA SALES_2026/Q1_Sales.xlsx",
         "ZETA SALES_2026/Q2_Sales.xlsx",
         "ZETA SALES_2026/Q3_SALES.xlsx",
+        "ZETA SALES_2026/Q4_SALES.xlsx",
         "ZETA SALES_2026/TGT.xlsx",
         "ZETA SALES_2026/june.xlsx",
         "ZETA SALES_2026/June TGT 2026.xlsx",
@@ -406,6 +407,7 @@
         "TOTAL_SALES_2026.xlsx",
         "ZETA SALES_2026/june.xlsx",
         "ZETA SALES_2026/Q3_SALES.xlsx",
+        "ZETA SALES_2026/Q4_SALES.xlsx",
         "ZETA SALES_2026/CHC_BU_YTD_PERFROMANCE.xlsx"
       ],
       "depends_on": [],
@@ -431,7 +433,8 @@
         "ZETA SALES_2026/Q1_Sales.xlsx",
         "ZETA SALES_2026/Q2_Sales.xlsx",
         "ZETA SALES_2026/june.xlsx",
-        "ZETA SALES_2026/Q3_SALES.xlsx"
+        "ZETA SALES_2026/Q3_SALES.xlsx",
+        "ZETA SALES_2026/Q4_SALES.xlsx"
       ],
       "depends_on": [],
       "outputs": [
@@ -686,7 +689,8 @@
         "ZETA SALES_2026/Q1_Sales.xlsx",
         "ZETA SALES_2026/Q2_Sales.xlsx",
         "ZETA SALES_2026/june.xlsx",
-        "ZETA SALES_2026/Q3_SALES.xlsx"
+        "ZETA SALES_2026/Q3_SALES.xlsx",
+        "ZETA SALES_2026/Q4_SALES.xlsx"
       ],
       "depends_on": [
         "coverage",

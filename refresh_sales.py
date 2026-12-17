@@ -136,6 +136,8 @@ CHC_NEW_TGT_LABEL = 'chc_ytd_newtgt'
 # None, and the ETL fails loud on "missing required column(s)" the moment
 # it reaches this source.
 Q3_XLSX      = os.path.join(ROOT_DIR, 'ZETA SALES_2026', 'Q3_SALES.xlsx')
+Q4_XLSX      = os.path.join(ROOT_DIR, 'ZETA SALES_2026', 'Q4_SALES.xlsx')
+Q4_SHEET     = 'Oct-Dec'    # 2026-12-17: Ahmed's Q4 file (October first), same layout as Q3 (Date 'YYYYMM', TargetIndex Original/Buffer)
 Q3_SHEET     = 'July-Sep'   # 2026-09-21: Ahmed re-exported Q3_SALES.xlsx; sheet renamed 'April-June' -> 'July-Sep', blank spacer row before header removed (read_source_header still handles both)
 
 # Shortage Target scenario override file (2026-08-26) -- Ahmed's own real
@@ -1096,7 +1098,7 @@ def get_progress(conn):
 # output-formatting changes). On mismatch the checkpoint is discarded and
 # the run starts clean, which costs one full re-read but guarantees every
 # row in the cache was produced by exactly one version of the rules.
-ETL_RULES_VERSION = '2026-11-13.chc_actuals_from_tgtnew'  # CHC/CHC_SALES actuals read from TGT NEW sheet; old CHC sheet = Working target only. Previous: '2026-10-30.chc_dynamic_tgt'  # CHC new target = Official AND Dynamic (ex-Shortage) for CHC/CHC_SALES; TGT NEW rows with TargetValue but blank TargetIndex read as target. Previous: '2026-09-25.chc_new_official_tgt'  # CHC new 2026 target loaded as Official (CHC_NEW_TGT_SHEET). Previous: '2026-09-15.fix_unknown_month'  # Exclude unparseable/blank date rows (removes 2026-Unknown month)
+ETL_RULES_VERSION = '2026-12-17.q4_source'  # Q4_SALES.xlsx (Oct-Dec) added as a source. Previous: '2026-11-13.chc_actuals_from_tgtnew'  # CHC/CHC_SALES actuals read from TGT NEW sheet; old CHC sheet = Working target only. Previous: '2026-10-30.chc_dynamic_tgt'  # CHC new target = Official AND Dynamic (ex-Shortage) for CHC/CHC_SALES; TGT NEW rows with TargetValue but blank TargetIndex read as target. Previous: '2026-09-25.chc_new_official_tgt'  # CHC new 2026 target loaded as Official (CHC_NEW_TGT_SHEET). Previous: '2026-09-15.fix_unknown_month'  # Exclude unparseable/blank date rows (removes 2026-Unknown month)
 # actual-sales preservation (e.g. Noon/online accounts). '_hdrfix' (same day, added on top): Q3_XLSX's
 # real file has one blank spacer row before its header (see the Q3_XLSX comment above) -- without
 # read_source_header() skipping it, every column resolves to None and validate_source() fails loud
@@ -1557,6 +1559,7 @@ SOURCES = [
     (CHC_AUTHORITY_LABEL, CHC_YTD_XLSX, CHC_YTD_SHEET, 'chcytd_rows_done', 'chcytd_complete'),
     (CHC_NEW_TGT_LABEL, CHC_YTD_XLSX, CHC_NEW_TGT_SHEET, 'chcnewtgt_rows_done', 'chcnewtgt_complete'),
     ('q3',       Q3_XLSX,      Q3_SHEET,      'q3_rows_done',      'q3_complete'),
+    ('q4',       Q4_XLSX,      Q4_SHEET,      'q4_rows_done',      'q4_complete'),
 ]
 REQUIRED_SOURCE_LABELS = {label for label, *_ in SOURCES}  # every current source is required
 
@@ -1575,7 +1578,7 @@ SOURCE_KIND = {  # label -> 'actuals' | 'targets' | 'mixed' (both actuals and ta
     'q1': 'actuals', 'q2': 'actuals', 'q_tgt': 'targets',
     'june': 'actuals', 'june_tgt': 'targets', CHC_AUTHORITY_LABEL: 'targets',  # Working target only since 2026-11-13
     CHC_NEW_TGT_LABEL: 'mixed',  # CHC actuals + new (Official/Dynamic) target since 2026-11-13
-    'q3': 'mixed',
+    'q3': 'mixed', 'q4': 'mixed',
 }
 VALID_MONTHS = {f'2026-{m:02d}' for m in range(1, 13)}
 

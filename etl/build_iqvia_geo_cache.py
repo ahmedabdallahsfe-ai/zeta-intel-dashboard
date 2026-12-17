@@ -120,7 +120,7 @@ FORM_SPLIT = {'Evastine': {'iq_product': 'EVASTINE', 'parts': [
     ('Evastine oral solution', ANTIHIST_PEDIA, 'PEDIA', 'Cluster')]}}
 STORE_SUBTYPES = {'Stores', 'SubAgent'}
 ANCHOR_IGNORE = ['ZETACOLEST PLUS']  # no IQVIA territory data for its market -> not shown on the page
-SALES = [('Q1_Sales.xlsx', 'SalesPerDistributor'), ('Q2_Sales.xlsx', 'SalesPerDistributor'), ('june.xlsx', 'SalesPerDistributor'), ('Q3_SALES.xlsx', 'July-Sep')]
+SALES = [('Q1_Sales.xlsx', 'SalesPerDistributor'), ('Q2_Sales.xlsx', 'SalesPerDistributor'), ('june.xlsx', 'SalesPerDistributor'), ('Q3_SALES.xlsx', 'July-Sep'), ('Q4_SALES.xlsx', 'Oct-Dec')]
 NATIONAL_POS = '— National (no position)'
 # ---- Zeta in-house sales vs target by position (2026-10-11, Ahmed: target contribution + achievement in the position drill-down) ----
 # Source cache/sales.data.js (read-only) with the SAME rules as the Sales page / Rep 360: actual = non-mirror rows Value;

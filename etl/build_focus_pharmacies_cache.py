@@ -42,9 +42,10 @@ SOURCES = [  # same actual sources as refresh_sales.py SOURCES (non-CHC)
     ('q2', 'Q2_Sales.xlsx', 'SalesPerDistributor'),
     ('june', 'june.xlsx', 'SalesPerDistributor'),
     ('q3', 'Q3_SALES.xlsx', 'July-Sep'),
+    ('q4', 'Q4_SALES.xlsx', 'Oct-Dec'),
 ]
 FOCUS_LINE = 'GIT_SALES'
-GIT_BU_LINES = {'GIT-I', 'GIT-II', 'GIT-III', 'DERMA', 'NEUROSCIENCE', 'CNS', 'GIT I', 'GIT II', 'GIT III'}
+GIT_BU_LINES = {'GIT-I', 'GIT-II', 'GIT-III', 'DERMA', 'NEUROSCIENCE', 'NEUROSCIENCE-I', 'NEUROSCIENCE-II', 'CNS', 'GIT I', 'GIT II', 'GIT III'}
 YEAR = 2026
 
 

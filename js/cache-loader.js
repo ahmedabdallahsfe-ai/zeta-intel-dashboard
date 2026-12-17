@@ -58,7 +58,7 @@
       file: "cache/customer_analytics.data.js",
       globalVar: "CUSTOMER_ANALYTICS_CACHE",
       label: "Customer analytics",
-      version: "20261113_1943_auto",
+      version: "20261217_1410_auto",
     },
     market_intel: {
       file: "cache/market_intel.data.js",
@@ -77,13 +77,13 @@
       file: "cache/coaching.data.js",
       globalVar: "COACHING_CACHE",
       label: "Coaching intelligence",
-      version: "20261123_1245_auto",
+      version: "20261217_1410_auto",
     },
     business_review: {
       file: "cache/business_review.data.js",
       globalVar: "BUSINESS_REVIEW_CACHE",
       label: "BU business review",
-      version: "20261130_2041_auto",
+      version: "20261217_1410_auto",
     },
     list_intel: {
       file: "cache/list_intel.data.js",
@@ -102,7 +102,7 @@
       file: "cache/iqvia_geo.data.js",
       globalVar: "IQVIA_GEO_CACHE",
       label: "Territory market insights (IQVIA geo)",
-      version: "20261202_1353_auto",
+      version: "20261217_1410_auto",
     },
     // Market Growth Forecast (2026-10-12) -- etl/build_market_forecast_v2.py --publish (champion, 2026-10-13)
     market_forecast: {
@@ -123,7 +123,7 @@
       file: "cache/market_forecast_inhouse.data.js",
       globalVar: "MARKET_FORECAST_INHOUSE",
       label: "Market growth forecast (in-house sales)",
-      version: "20261202_1353_auto",
+      version: "20261217_1410_auto",
     },
     // Territory Design Lab (2026-12-09) -- static snapshot (Structure.xlsx organogram + IQVIA territory Oct-30-2026 + CRM lists 1-Nov-2026)
     territory_design: {
@@ -151,7 +151,7 @@
       file: "cache/focus_pharmacies.data.js",
       globalVar: "FOCUS_PHARMACIES_CACHE",
       label: "GIT-S focus pharmacies",
-      version: "20261113_1943_auto",
+      version: "20261217_1410_auto",
     },
     ims_rx: {
       file: "cache/ims_rx.data.js",

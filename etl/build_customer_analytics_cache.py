@@ -63,6 +63,8 @@ JUNE_XLSX = os.path.join(ROOT_DIR, 'ZETA SALES_2026', 'june.xlsx')
 JUNE_SHEET = 'SalesPerDistributor'
 Q3_XLSX = os.path.join(ROOT_DIR, 'ZETA SALES_2026', 'Q3_SALES.xlsx')
 Q3_SHEET = 'July-Sep'
+Q4_XLSX = os.path.join(ROOT_DIR, 'ZETA SALES_2026', 'Q4_SALES.xlsx')  # 2026-12-17
+Q4_SHEET = 'Oct-Dec'
 CHC_YTD_XLSX = os.path.join(ROOT_DIR, 'ZETA SALES_2026', 'CHC_BU_YTD_PERFROMANCE.xlsx')
 CHC_YTD_SHEET = 'CHC_YTD_PERFROMANCE TGT NEW'  # 2026-11-13: CHC actuals now read from TGT NEW (has Sep); target rows carry no CustomerID so they are skipped. Previous: 'CHC_YTD_PERFROMANCE'
 OUT_JSON = os.path.join(ROOT_DIR, 'cache', 'customer_analytics.json')
@@ -107,6 +109,7 @@ LINE_TO_BU = {
     'DIAB-I': 'DIAB', 'DIAB-II': 'DIAB', 'DIAB-III': 'DIAB', 'DIAB-IV': 'DIAB',
     'Derma': 'GIT', 'CNS': 'GIT', 'GIT-I': 'GIT', 'GIT-II': 'GIT', 'GIT-III': 'GIT',
     'NEUROSCIENCE': 'GIT',
+    'NEUROSCIENCE-I': 'GIT', 'NEUROSCIENCE-II': 'GIT',  # 2026-12-17 Oct split
 }
 
 # Which clusters to build in this run -- extend this set to cover the rest;
@@ -384,6 +387,14 @@ def main():
         scanned += scan_sheet(q3_sheet, 'q3 (' + Q3_XLSX + ')', t0, clusters, item_value, item_customers,
                               item_value_by_bu, item_customers_by_bu, bu_customers, item_value_by_bu_line)
         del q3_wb, q3_sheet
+
+    if os.path.exists(Q4_XLSX):
+        q4_wb = CalamineWorkbook.from_path(Q4_XLSX)
+        q4_sheet = q4_wb.get_sheet_by_name(Q4_SHEET)
+        print(f'[{time.time()-t0:.1f}s] Q4 sheet parsed', file=sys.stderr, flush=True)
+        scanned += scan_sheet(q4_sheet, 'q4 (' + Q4_XLSX + ')', t0, clusters, item_value, item_customers,
+                              item_value_by_bu, item_customers_by_bu, bu_customers, item_value_by_bu_line)
+        del q4_wb, q4_sheet
 
     if os.path.exists(CHC_YTD_XLSX):
         chc_wb = CalamineWorkbook.from_path(CHC_YTD_XLSX)

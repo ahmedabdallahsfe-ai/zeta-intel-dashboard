@@ -873,8 +873,12 @@
     var getNormLine = (global.SEMANTIC && global.SEMANTIC.normalizeLine) ? global.SEMANTIC.normalizeLine : function (l) { return l; };
     return parts.some(function (p) {
       var canon = getNormLine(p);
+      // 2026-12-17: from Oct-2026 Sales books Neuroscience as NEUROSCIENCE-I / -II;
+      // a CNS (= NEUROSCIENCE) login keeps seeing both.
+      var neuroSplit = /^NEUROSCIENCE[\s\-]+I{1,2}$/i.test(p);
       return s.lines.some(function (userLine) {
         var userCanon = getNormLine(userLine);
+        if (neuroSplit && userCanon === "CNS") return true;
         return userLine === p ||
                (userCanon && canon && userCanon === canon) ||
                userLine.toUpperCase() === p.toUpperCase() ||
